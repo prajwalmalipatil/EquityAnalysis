@@ -598,5 +598,10 @@
     "date": "2026-11-27",
     "events": 89,
     "business_score": 0.0
+  },
+  {
+    "date": "2026-12-01",
+    "events": 89,
+    "business_score": 0.0
   }
 ]
