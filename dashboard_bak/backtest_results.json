@@ -1,12 +1,44 @@
 {
-  "generated_at": "2026-12-08T00:54:33.285453+00:00",
+  "generated_at": "2026-12-08T22:49:23.240081+00:00",
   "overall_metrics": {
-    "total_sequences": 9407,
-    "win_rate": 75.81120943952803,
-    "total_completed": 257,
+    "total_sequences": 9600,
+    "win_rate": 76.0932944606414,
+    "total_completed": 261,
     "total_failed": 82
   },
   "completions_daily": [
+    {
+      "symbol": "NCC",
+      "start_date": "2026-11-23",
+      "completion_date": "2026-12-01",
+      "trigger_pattern": "Contested Bullish Divergence",
+      "t_vol": 1665382.0,
+      "vol_surge_pct": 59.993659363726756,
+      "fwd_return_5b": -4.576271186440687,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.24468085106382712,
+      "drift_score": 0.5783188766579777,
+      "confidence": 21.4
+    },
+    {
+      "symbol": "GLENMARK",
+      "start_date": "2026-11-23",
+      "completion_date": "2026-12-01",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 840504.0,
+      "vol_surge_pct": 67.57895912129628,
+      "fwd_return_5b": 3.451114922813033,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.7659297789336804,
+      "drift_score": 0.6827557827577743,
+      "confidence": 44.3
+    },
     {
       "symbol": "BAJAJ-AUTO",
       "start_date": "2026-11-19",
@@ -3258,6 +3290,22 @@
       "confidence": 52.6
     },
     {
+      "symbol": "NIFTY50",
+      "start_date": "2026-07-05",
+      "completion_date": "2026-09-06",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 1479400.0,
+      "vol_surge_pct": 17.805383022774322,
+      "fwd_return_5b": 8.660797456797106,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.3843310641682458,
+      "close_score": 1.0,
+      "drift_score": 1.0,
+      "confidence": 75.4
+    },
+    {
       "symbol": "PNBHOUSING",
       "start_date": "2026-08-02",
       "completion_date": "2026-09-06",
@@ -3448,6 +3496,22 @@
       "close_score": 0.16150943396226483,
       "drift_score": 0.5808115059360915,
       "confidence": 30.5
+    },
+    {
+      "symbol": "NIFTY50",
+      "start_date": "2026-05-03",
+      "completion_date": "2026-07-05",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 1521700.0,
+      "vol_surge_pct": 28.207936641671584,
+      "fwd_return_5b": -8.611336027512907,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.9304317515347511,
+      "drift_score": 0.5586995410530372,
+      "confidence": 68.4
     },
     {
       "symbol": "INFY",
@@ -4066,7 +4130,7 @@
       "trigger_pattern": "Bearish Impulse Convergence",
       "t_vol": 11478081.0,
       "vol_surge_pct": 53.121499411490916,
-      "fwd_return_5b": -19.738648218305606,
+      "fwd_return_5b": -16.64195904024598,
       "win": true,
       "sentiment": "Bearish",
       "gauntlet_passed": true,
