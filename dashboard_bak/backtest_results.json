@@ -1,27 +1,59 @@
 {
-  "generated_at": "2026-12-08T22:49:23.240081+00:00",
+  "generated_at": "2026-12-10T01:53:32.997906+00:00",
   "overall_metrics": {
-    "total_sequences": 9600,
-    "win_rate": 76.0932944606414,
-    "total_completed": 261,
+    "total_sequences": 9471,
+    "win_rate": 76.0233918128655,
+    "total_completed": 260,
     "total_failed": 82
   },
   "completions_daily": [
     {
-      "symbol": "NCC",
-      "start_date": "2026-11-23",
-      "completion_date": "2026-12-01",
-      "trigger_pattern": "Contested Bullish Divergence",
-      "t_vol": 1665382.0,
-      "vol_surge_pct": 59.993659363726756,
-      "fwd_return_5b": -4.576271186440687,
+      "symbol": "TCS",
+      "start_date": "2026-11-25",
+      "completion_date": "2026-12-02",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 5534593.0,
+      "vol_surge_pct": 10.655100375655202,
+      "fwd_return_5b": 6.76763271617174,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.6560071754218018,
+      "close_score": 1.0,
+      "drift_score": 0.8553191489361663,
+      "confidence": 83.3
+    },
+    {
+      "symbol": "ASIANPAINT",
+      "start_date": "2026-11-25",
+      "completion_date": "2026-12-02",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 938757.0,
+      "vol_surge_pct": 23.894297011513665,
+      "fwd_return_5b": -0.8081436009013979,
       "win": true,
       "sentiment": "Bearish",
       "gauntlet_passed": true,
       "vol_score": 0.0,
-      "close_score": 0.24468085106382712,
-      "drift_score": 0.5783188766579777,
-      "confidence": 21.4
+      "close_score": 0.965352449223416,
+      "drift_score": 1.0,
+      "confidence": 58.6
+    },
+    {
+      "symbol": "BRITANNIA",
+      "start_date": "2026-11-25",
+      "completion_date": "2026-12-02",
+      "trigger_pattern": "Contested Bearish Divergence",
+      "t_vol": 836453.0,
+      "vol_surge_pct": 38.82115710160321,
+      "fwd_return_5b": 1.5195071868583163,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 1.0,
+      "close_score": 0.12412587412587293,
+      "drift_score": 0.624125874125873,
+      "confidence": 57.4
     },
     {
       "symbol": "GLENMARK",
@@ -38,6 +70,22 @@
       "close_score": 0.7659297789336804,
       "drift_score": 0.6827557827577743,
       "confidence": 44.3
+    },
+    {
+      "symbol": "NCC",
+      "start_date": "2026-11-23",
+      "completion_date": "2026-12-01",
+      "trigger_pattern": "Contested Bullish Divergence",
+      "t_vol": 1665382.0,
+      "vol_surge_pct": 59.993659363726756,
+      "fwd_return_5b": -4.576271186440687,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.24468085106382712,
+      "drift_score": 0.5783188766579777,
+      "confidence": 21.4
     },
     {
       "symbol": "BAJAJ-AUTO",
@@ -72,22 +120,6 @@
       "confidence": 56.6
     },
     {
-      "symbol": "DELHIVERY",
-      "start_date": "2026-11-16",
-      "completion_date": "2026-11-23",
-      "trigger_pattern": "Contested Bearish Divergence",
-      "t_vol": 7500779.0,
-      "vol_surge_pct": 601.3882304316643,
-      "fwd_return_5b": 1.7067833698030659,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 1.0,
-      "close_score": 0.2934579439252345,
-      "drift_score": 0.6156801661474585,
-      "confidence": 64.1
-    },
-    {
       "symbol": "HEROMOTOCO",
       "start_date": "2026-11-16",
       "completion_date": "2026-11-23",
@@ -104,20 +136,20 @@
       "confidence": 44.7
     },
     {
-      "symbol": "TATACONSUM",
-      "start_date": "2026-11-13",
-      "completion_date": "2026-11-20",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 1430588.0,
-      "vol_surge_pct": 106.94170403587444,
-      "fwd_return_5b": 2.5867289557920117,
+      "symbol": "DELHIVERY",
+      "start_date": "2026-11-16",
+      "completion_date": "2026-11-23",
+      "trigger_pattern": "Contested Bearish Divergence",
+      "t_vol": 7500779.0,
+      "vol_surge_pct": 601.3882304316643,
+      "fwd_return_5b": 1.7067833698030659,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 1.0,
-      "drift_score": 1.0,
-      "confidence": 60.0
+      "vol_score": 1.0,
+      "close_score": 0.2934579439252345,
+      "drift_score": 0.6156801661474585,
+      "confidence": 64.1
     },
     {
       "symbol": "APOLLOHOSP",
@@ -134,6 +166,22 @@
       "close_score": 0.9384920634920635,
       "drift_score": 1.0,
       "confidence": 66.6
+    },
+    {
+      "symbol": "TATACONSUM",
+      "start_date": "2026-11-13",
+      "completion_date": "2026-11-20",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 1430588.0,
+      "vol_surge_pct": 106.94170403587444,
+      "fwd_return_5b": 2.5867289557920117,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 1.0,
+      "drift_score": 1.0,
+      "confidence": 60.0
     },
     {
       "symbol": "SAIL",
@@ -232,22 +280,6 @@
       "confidence": 70.6
     },
     {
-      "symbol": "POLICYBZR",
-      "start_date": "2026-10-30",
-      "completion_date": "2026-11-06",
-      "trigger_pattern": "Contested Bullish Divergence",
-      "t_vol": 9418178.0,
-      "vol_surge_pct": 630.1643342628837,
-      "fwd_return_5b": -1.3650465356773573,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 1.0,
-      "close_score": 0.08182784272051057,
-      "drift_score": 0.5818278427205106,
-      "confidence": 54.9
-    },
-    {
       "symbol": "GODREJPROP",
       "start_date": "2026-10-30",
       "completion_date": "2026-11-06",
@@ -264,6 +296,22 @@
       "confidence": 85.4
     },
     {
+      "symbol": "POLICYBZR",
+      "start_date": "2026-10-30",
+      "completion_date": "2026-11-06",
+      "trigger_pattern": "Contested Bullish Divergence",
+      "t_vol": 9418178.0,
+      "vol_surge_pct": 630.1643342628837,
+      "fwd_return_5b": -1.3650465356773573,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 1.0,
+      "close_score": 0.08182784272051057,
+      "drift_score": 0.5818278427205106,
+      "confidence": 54.9
+    },
+    {
       "symbol": "INDUSTOWER",
       "start_date": "2026-10-29",
       "completion_date": "2026-11-05",
@@ -278,22 +326,6 @@
       "close_score": 0.9113924050632923,
       "drift_score": 1.0,
       "confidence": 58.0
-    },
-    {
-      "symbol": "MANAPPURAM",
-      "start_date": "2026-10-28",
-      "completion_date": "2026-11-04",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 4850252.0,
-      "vol_surge_pct": 192.19987360752907,
-      "fwd_return_5b": 3.7555697008275017,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.18083982662081866,
-      "close_score": 0.7906976744186063,
-      "drift_score": 0.7073643410852724,
-      "confidence": 53.0
     },
     {
       "symbol": "ADANIGREEN",
@@ -326,6 +358,22 @@
       "close_score": 0.7515527950310523,
       "drift_score": 1.0,
       "confidence": 50.1
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "start_date": "2026-10-28",
+      "completion_date": "2026-11-04",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 4850252.0,
+      "vol_surge_pct": 192.19987360752907,
+      "fwd_return_5b": 3.7555697008275017,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.18083982662081866,
+      "close_score": 0.7906976744186063,
+      "drift_score": 0.7073643410852724,
+      "confidence": 53.0
     },
     {
       "symbol": "ADANIENSOL",
@@ -392,6 +440,22 @@
       "confidence": 24.3
     },
     {
+      "symbol": "DIXON",
+      "start_date": "2026-10-15",
+      "completion_date": "2026-10-23",
+      "trigger_pattern": "Contested Bullish Divergence",
+      "t_vol": 477554.0,
+      "vol_surge_pct": 53.60817778578344,
+      "fwd_return_5b": -1.7067286212134751,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.908013770506082,
+      "close_score": 0.12371134020618557,
+      "drift_score": 0.6237113402061856,
+      "confidence": 53.7
+    },
+    {
       "symbol": "NUVAMA",
       "start_date": "2026-10-15",
       "completion_date": "2026-10-23",
@@ -422,22 +486,6 @@
       "close_score": 0.12188365650969812,
       "drift_score": 0.6056234939080685,
       "confidence": 43.6
-    },
-    {
-      "symbol": "DIXON",
-      "start_date": "2026-10-15",
-      "completion_date": "2026-10-23",
-      "trigger_pattern": "Contested Bullish Divergence",
-      "t_vol": 477554.0,
-      "vol_surge_pct": 53.60817778578344,
-      "fwd_return_5b": -1.7067286212134751,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.908013770506082,
-      "close_score": 0.12371134020618557,
-      "drift_score": 0.6237113402061856,
-      "confidence": 53.7
     },
     {
       "symbol": "LICHSGFIN",
@@ -536,36 +584,20 @@
       "confidence": 66.2
     },
     {
-      "symbol": "360ONE",
+      "symbol": "KAYNES",
       "start_date": "2026-10-05",
       "completion_date": "2026-10-12",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 734690.0,
-      "vol_surge_pct": 30.049280267359602,
-      "fwd_return_5b": 0.8234303359221441,
+      "t_vol": 908631.0,
+      "vol_surge_pct": 28.578160288449016,
+      "fwd_return_5b": 2.1073213121877066,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
       "vol_score": 0.0,
-      "close_score": 0.7959183673469388,
-      "drift_score": 0.66093737875378,
-      "confidence": 45.1
-    },
-    {
-      "symbol": "HINDUNILVR",
-      "start_date": "2026-10-05",
-      "completion_date": "2026-10-12",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 1576062.0,
-      "vol_surge_pct": 61.63561422706654,
-      "fwd_return_5b": 4.1961882792332545,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.1987565063828991,
-      "close_score": 1.0,
-      "drift_score": 0.9901960784313704,
-      "confidence": 67.8
+      "close_score": 0.7361963190184035,
+      "drift_score": 1.0,
+      "confidence": 49.4
     },
     {
       "symbol": "VOLTAS",
@@ -584,20 +616,36 @@
       "confidence": 87.9
     },
     {
-      "symbol": "KAYNES",
+      "symbol": "HINDUNILVR",
       "start_date": "2026-10-05",
       "completion_date": "2026-10-12",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 908631.0,
-      "vol_surge_pct": 28.578160288449016,
-      "fwd_return_5b": 2.1073213121877066,
+      "t_vol": 1576062.0,
+      "vol_surge_pct": 61.63561422706654,
+      "fwd_return_5b": 4.1961882792332545,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.1987565063828991,
+      "close_score": 1.0,
+      "drift_score": 0.9901960784313704,
+      "confidence": 67.8
+    },
+    {
+      "symbol": "360ONE",
+      "start_date": "2026-10-05",
+      "completion_date": "2026-10-12",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 734690.0,
+      "vol_surge_pct": 30.049280267359602,
+      "fwd_return_5b": 0.8234303359221441,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
       "vol_score": 0.0,
-      "close_score": 0.7361963190184035,
-      "drift_score": 1.0,
-      "confidence": 49.4
+      "close_score": 0.7959183673469388,
+      "drift_score": 0.66093737875378,
+      "confidence": 45.1
     },
     {
       "symbol": "ABB",
@@ -632,6 +680,22 @@
       "confidence": 54.4
     },
     {
+      "symbol": "RELIANCE",
+      "start_date": "2026-09-28",
+      "completion_date": "2026-10-06",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 24191416.0,
+      "vol_surge_pct": 77.84734092618856,
+      "fwd_return_5b": -4.852216748768465,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.9326950039626718,
+      "close_score": 0.9878787878787851,
+      "drift_score": 0.5143105059404551,
+      "confidence": 87.1
+    },
+    {
       "symbol": "NHPC",
       "start_date": "2026-09-28",
       "completion_date": "2026-10-06",
@@ -664,52 +728,20 @@
       "confidence": 85.7
     },
     {
-      "symbol": "RELIANCE",
-      "start_date": "2026-09-28",
-      "completion_date": "2026-10-06",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 24191416.0,
-      "vol_surge_pct": 77.84734092618856,
-      "fwd_return_5b": -4.852216748768465,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.9326950039626718,
-      "close_score": 0.9878787878787851,
-      "drift_score": 0.5143105059404551,
-      "confidence": 87.1
-    },
-    {
-      "symbol": "OIL",
+      "symbol": "IDEA",
       "start_date": "2026-09-21",
       "completion_date": "2026-09-28",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 2648023.0,
-      "vol_surge_pct": 219.0208506265308,
-      "fwd_return_5b": -5.128205128205128,
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 527812273.0,
+      "vol_surge_pct": 76.74289117643387,
+      "fwd_return_5b": 0.6681514476614688,
       "win": true,
-      "sentiment": "Bearish",
+      "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 0.12205046670516828,
-      "close_score": 0.764150943396226,
-      "drift_score": 0.7230550529852695,
-      "confidence": 49.9
-    },
-    {
-      "symbol": "JIOFIN",
-      "start_date": "2026-09-21",
-      "completion_date": "2026-09-28",
-      "trigger_pattern": "Contested Bullish Divergence",
-      "t_vol": 8586144.0,
-      "vol_surge_pct": 46.45290064328349,
-      "fwd_return_5b": -3.8548752834467117,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.2918454935622288,
-      "drift_score": 0.6009364026531425,
-      "confidence": 23.7
+      "vol_score": 0.0952819072792892,
+      "close_score": 0.8615384615384615,
+      "drift_score": 1.0,
+      "confidence": 58.3
     },
     {
       "symbol": "GODREJPROP",
@@ -728,22 +760,6 @@
       "confidence": 22.6
     },
     {
-      "symbol": "IDEA",
-      "start_date": "2026-09-21",
-      "completion_date": "2026-09-28",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 527812273.0,
-      "vol_surge_pct": 76.74289117643387,
-      "fwd_return_5b": 0.6681514476614688,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0952819072792892,
-      "close_score": 0.8615384615384615,
-      "drift_score": 1.0,
-      "confidence": 58.3
-    },
-    {
       "symbol": "CONCOR",
       "start_date": "2026-09-21",
       "completion_date": "2026-09-28",
@@ -760,6 +776,38 @@
       "confidence": 50.8
     },
     {
+      "symbol": "JIOFIN",
+      "start_date": "2026-09-21",
+      "completion_date": "2026-09-28",
+      "trigger_pattern": "Contested Bullish Divergence",
+      "t_vol": 8586144.0,
+      "vol_surge_pct": 46.45290064328349,
+      "fwd_return_5b": -3.8548752834467117,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.2918454935622288,
+      "drift_score": 0.6009364026531425,
+      "confidence": 23.7
+    },
+    {
+      "symbol": "OIL",
+      "start_date": "2026-09-21",
+      "completion_date": "2026-09-28",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 2648023.0,
+      "vol_surge_pct": 219.0208506265308,
+      "fwd_return_5b": -5.128205128205128,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.12205046670516828,
+      "close_score": 0.764150943396226,
+      "drift_score": 0.7230550529852695,
+      "confidence": 49.9
+    },
+    {
       "symbol": "ASHOKLEY",
       "start_date": "2026-09-17",
       "completion_date": "2026-09-24",
@@ -774,22 +822,6 @@
       "close_score": 0.9739696312364416,
       "drift_score": 0.760486485169023,
       "confidence": 72.5
-    },
-    {
-      "symbol": "HINDPETRO",
-      "start_date": "2026-09-17",
-      "completion_date": "2026-09-24",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 6539998.0,
-      "vol_surge_pct": 201.26438952484048,
-      "fwd_return_5b": 0.17123287671233525,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.6296617669608127,
-      "close_score": 1.0,
-      "drift_score": 1.0,
-      "confidence": 85.2
     },
     {
       "symbol": "BPCL",
@@ -822,6 +854,22 @@
       "close_score": 1.0,
       "drift_score": 1.0,
       "confidence": 62.8
+    },
+    {
+      "symbol": "HINDPETRO",
+      "start_date": "2026-09-17",
+      "completion_date": "2026-09-24",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 6539998.0,
+      "vol_surge_pct": 201.26438952484048,
+      "fwd_return_5b": 0.17123287671233525,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.6296617669608127,
+      "close_score": 1.0,
+      "drift_score": 1.0,
+      "confidence": 85.2
     },
     {
       "symbol": "PAGEIND",
@@ -872,22 +920,6 @@
       "confidence": 50.0
     },
     {
-      "symbol": "MUTHOOTFIN",
-      "start_date": "2026-09-08",
-      "completion_date": "2026-09-16",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 1027017.0,
-      "vol_surge_pct": 83.24929342240492,
-      "fwd_return_5b": -0.04329941545790116,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.09267734766805824,
-      "close_score": 0.7216642754662839,
-      "drift_score": 1.0,
-      "confidence": 52.6
-    },
-    {
       "symbol": "PAYTM",
       "start_date": "2026-09-08",
       "completion_date": "2026-09-16",
@@ -902,6 +934,22 @@
       "close_score": 0.9106280193236705,
       "drift_score": 0.5752471839428361,
       "confidence": 87.9
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "start_date": "2026-09-08",
+      "completion_date": "2026-09-16",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 1027017.0,
+      "vol_surge_pct": 83.24929342240492,
+      "fwd_return_5b": -0.04329941545790116,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.09267734766805824,
+      "close_score": 0.7216642754662839,
+      "drift_score": 1.0,
+      "confidence": 52.6
     },
     {
       "symbol": "UPL",
@@ -1000,22 +1048,6 @@
       "confidence": 51.6
     },
     {
-      "symbol": "NHPC",
-      "start_date": "2026-08-20",
-      "completion_date": "2026-08-27",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 7599544.0,
-      "vol_surge_pct": 23.68471720152394,
-      "fwd_return_5b": -2.259960809928157,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8260869565217354,
-      "drift_score": 0.7546583850931543,
-      "confidence": 48.1
-    },
-    {
       "symbol": "IIFL",
       "start_date": "2026-08-20",
       "completion_date": "2026-08-27",
@@ -1032,6 +1064,22 @@
       "confidence": 93.0
     },
     {
+      "symbol": "NHPC",
+      "start_date": "2026-08-20",
+      "completion_date": "2026-08-27",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 7599544.0,
+      "vol_surge_pct": 23.68471720152394,
+      "fwd_return_5b": -2.259960809928157,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8260869565217354,
+      "drift_score": 0.7546583850931543,
+      "confidence": 48.1
+    },
+    {
       "symbol": "TATAELXSI",
       "start_date": "2026-08-17",
       "completion_date": "2026-08-24",
@@ -1046,6 +1094,22 @@
       "close_score": 0.941747572815534,
       "drift_score": 1.0,
       "confidence": 57.7
+    },
+    {
+      "symbol": "TCS",
+      "start_date": "2026-08-14",
+      "completion_date": "2026-08-21",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 2237636.0,
+      "vol_surge_pct": 0.24532291592000988,
+      "fwd_return_5b": -2.3284100781928716,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.9485148514851504,
+      "drift_score": 0.9361473603190718,
+      "confidence": 56.7
     },
     {
       "symbol": "MANKIND",
@@ -1080,22 +1144,6 @@
       "confidence": 54.3
     },
     {
-      "symbol": "TCS",
-      "start_date": "2026-08-14",
-      "completion_date": "2026-08-21",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 2237636.0,
-      "vol_surge_pct": 0.24532291592000988,
-      "fwd_return_5b": -2.3284100781928716,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.9485148514851504,
-      "drift_score": 0.9361473603190718,
-      "confidence": 56.7
-    },
-    {
       "symbol": "UNOMINDA",
       "start_date": "2026-08-12",
       "completion_date": "2026-08-19",
@@ -1128,22 +1176,6 @@
       "confidence": 45.7
     },
     {
-      "symbol": "PIIND",
-      "start_date": "2026-08-11",
-      "completion_date": "2026-08-18",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 2138051.0,
-      "vol_surge_pct": 863.2118610088705,
-      "fwd_return_5b": -1.5904572564612325,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 1.0,
-      "close_score": 0.8932676518883415,
-      "drift_score": 0.6491786393709571,
-      "confidence": 88.7
-    },
-    {
       "symbol": "IDEA",
       "start_date": "2026-08-11",
       "completion_date": "2026-08-18",
@@ -1160,20 +1192,20 @@
       "confidence": 91.2
     },
     {
-      "symbol": "UPL",
-      "start_date": "2026-08-07",
-      "completion_date": "2026-08-14",
+      "symbol": "PIIND",
+      "start_date": "2026-08-11",
+      "completion_date": "2026-08-18",
       "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 1964879.0,
-      "vol_surge_pct": 122.56242325937538,
-      "fwd_return_5b": -0.5239786856127967,
+      "t_vol": 2138051.0,
+      "vol_surge_pct": 863.2118610088705,
+      "fwd_return_5b": -1.5904572564612325,
       "win": true,
       "sentiment": "Bearish",
       "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 1.0,
-      "drift_score": 1.0,
-      "confidence": 60.0
+      "vol_score": 1.0,
+      "close_score": 0.8932676518883415,
+      "drift_score": 0.6491786393709571,
+      "confidence": 88.7
     },
     {
       "symbol": "MANKIND",
@@ -1190,6 +1222,22 @@
       "close_score": 0.831858407079646,
       "drift_score": 1.0,
       "confidence": 53.3
+    },
+    {
+      "symbol": "UPL",
+      "start_date": "2026-08-07",
+      "completion_date": "2026-08-14",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 1964879.0,
+      "vol_surge_pct": 122.56242325937538,
+      "fwd_return_5b": -0.5239786856127967,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 1.0,
+      "drift_score": 1.0,
+      "confidence": 60.0
     },
     {
       "symbol": "BDL",
@@ -1288,20 +1336,20 @@
       "confidence": 65.5
     },
     {
-      "symbol": "TECHM",
+      "symbol": "TCS",
       "start_date": "2026-07-16",
       "completion_date": "2026-07-23",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 10632264.0,
-      "vol_surge_pct": 266.22000554551886,
-      "fwd_return_5b": 7.275999485795093,
+      "t_vol": 5615138.0,
+      "vol_surge_pct": 8.03338851911317,
+      "fwd_return_5b": 9.081992063845904,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 1.0,
-      "close_score": 0.7902946273830174,
+      "vol_score": 0.0,
+      "close_score": 0.8998330550918199,
       "drift_score": 1.0,
-      "confidence": 91.6
+      "confidence": 56.0
     },
     {
       "symbol": "PERSISTENT",
@@ -1336,20 +1384,20 @@
       "confidence": 46.9
     },
     {
-      "symbol": "TCS",
+      "symbol": "TECHM",
       "start_date": "2026-07-16",
       "completion_date": "2026-07-23",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 5615138.0,
-      "vol_surge_pct": 8.03338851911317,
-      "fwd_return_5b": 9.081992063845904,
+      "t_vol": 10632264.0,
+      "vol_surge_pct": 266.22000554551886,
+      "fwd_return_5b": 7.275999485795093,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8998330550918199,
+      "vol_score": 1.0,
+      "close_score": 0.7902946273830174,
       "drift_score": 1.0,
-      "confidence": 56.0
+      "confidence": 91.6
     },
     {
       "symbol": "APLAPOLLO",
@@ -1400,22 +1448,6 @@
       "confidence": 55.7
     },
     {
-      "symbol": "MUTHOOTFIN",
-      "start_date": "2026-07-10",
-      "completion_date": "2026-07-17",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 1101513.0,
-      "vol_surge_pct": 49.44624814975111,
-      "fwd_return_5b": -0.22411774544237562,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8380386329866262,
-      "drift_score": 1.0,
-      "confidence": 53.5
-    },
-    {
       "symbol": "ZYDUSLIFE",
       "start_date": "2026-07-10",
       "completion_date": "2026-07-17",
@@ -1432,20 +1464,20 @@
       "confidence": 51.5
     },
     {
-      "symbol": "ASTRAL",
-      "start_date": "2026-07-09",
-      "completion_date": "2026-07-16",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 536850.0,
-      "vol_surge_pct": 1.805514204604708,
-      "fwd_return_5b": 3.907044299201159,
+      "symbol": "MUTHOOTFIN",
+      "start_date": "2026-07-10",
+      "completion_date": "2026-07-17",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 1101513.0,
+      "vol_surge_pct": 49.44624814975111,
+      "fwd_return_5b": -0.22411774544237562,
       "win": true,
-      "sentiment": "Bullish",
+      "sentiment": "Bearish",
       "gauntlet_passed": true,
       "vol_score": 0.0,
-      "close_score": 0.8359999999999945,
+      "close_score": 0.8380386329866262,
       "drift_score": 1.0,
-      "confidence": 53.4
+      "confidence": 53.5
     },
     {
       "symbol": "PRESTIGE",
@@ -1462,6 +1494,22 @@
       "close_score": 0.9063205417607227,
       "drift_score": 0.574798802630287,
       "confidence": 47.7
+    },
+    {
+      "symbol": "ASTRAL",
+      "start_date": "2026-07-09",
+      "completion_date": "2026-07-16",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 536850.0,
+      "vol_surge_pct": 1.805514204604708,
+      "fwd_return_5b": 3.907044299201159,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8359999999999945,
+      "drift_score": 1.0,
+      "confidence": 53.4
     },
     {
       "symbol": "AUBANK",
@@ -1544,22 +1592,6 @@
       "confidence": 70.4
     },
     {
-      "symbol": "PAYTM",
-      "start_date": "2026-06-30",
-      "completion_date": "2026-07-07",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 4234770.0,
-      "vol_surge_pct": 70.89267316887735,
-      "fwd_return_5b": 11.276083467094702,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.8347303422716126,
-      "close_score": 0.9094017094017102,
-      "drift_score": 0.9822172433822924,
-      "confidence": 89.4
-    },
-    {
       "symbol": "MCX",
       "start_date": "2026-06-30",
       "completion_date": "2026-07-07",
@@ -1574,6 +1606,22 @@
       "close_score": 0.7753623188405797,
       "drift_score": 1.0,
       "confidence": 74.9
+    },
+    {
+      "symbol": "PAYTM",
+      "start_date": "2026-06-30",
+      "completion_date": "2026-07-07",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 4234770.0,
+      "vol_surge_pct": 70.89267316887735,
+      "fwd_return_5b": 11.276083467094702,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.8347303422716126,
+      "close_score": 0.9094017094017102,
+      "drift_score": 0.9822172433822924,
+      "confidence": 89.4
     },
     {
       "symbol": "DIXON",
@@ -1592,22 +1640,6 @@
       "confidence": 26.5
     },
     {
-      "symbol": "HDFCAMC",
-      "start_date": "2026-06-25",
-      "completion_date": "2026-07-03",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 1613740.0,
-      "vol_surge_pct": 95.65844704125008,
-      "fwd_return_5b": -5.03535461752732,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.6315112361396511,
-      "close_score": 0.8573099415204699,
-      "drift_score": 0.5629703188789537,
-      "confidence": 70.8
-    },
-    {
       "symbol": "SHREECEM",
       "start_date": "2026-06-25",
       "completion_date": "2026-07-03",
@@ -1622,6 +1654,22 @@
       "close_score": 0.11413043478260869,
       "drift_score": 0.5030193236714976,
       "confidence": 54.6
+    },
+    {
+      "symbol": "HDFCAMC",
+      "start_date": "2026-06-25",
+      "completion_date": "2026-07-03",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 1613740.0,
+      "vol_surge_pct": 95.65844704125008,
+      "fwd_return_5b": -5.03535461752732,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.6315112361396511,
+      "close_score": 0.8573099415204699,
+      "drift_score": 0.5629703188789537,
+      "confidence": 70.8
     },
     {
       "symbol": "SHREECEM",
@@ -1672,22 +1720,6 @@
       "confidence": 58.6
     },
     {
-      "symbol": "AUROPHARMA",
-      "start_date": "2026-06-18",
-      "completion_date": "2026-06-25",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 2506592.0,
-      "vol_surge_pct": 165.35874783639724,
-      "fwd_return_5b": 4.19881687242798,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.8525581196142491,
-      "close_score": 0.9065255731922404,
-      "drift_score": 0.5331078516732525,
-      "confidence": 81.0
-    },
-    {
       "symbol": "INDUSTOWER",
       "start_date": "2026-06-18",
       "completion_date": "2026-06-25",
@@ -1702,6 +1734,22 @@
       "close_score": 0.7951807228915679,
       "drift_score": 0.7951807228915726,
       "confidence": 55.5
+    },
+    {
+      "symbol": "AUROPHARMA",
+      "start_date": "2026-06-18",
+      "completion_date": "2026-06-25",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 2506592.0,
+      "vol_surge_pct": 165.35874783639724,
+      "fwd_return_5b": 4.19881687242798,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.8525581196142491,
+      "close_score": 0.9065255731922404,
+      "drift_score": 0.5331078516732525,
+      "confidence": 81.0
     },
     {
       "symbol": "NHPC",
@@ -1752,22 +1800,6 @@
       "confidence": 64.7
     },
     {
-      "symbol": "IIFL",
-      "start_date": "2026-06-11",
-      "completion_date": "2026-06-18",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 2251326.0,
-      "vol_surge_pct": 52.74784175688181,
-      "fwd_return_5b": 1.6250944822373221,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8729792147806004,
-      "drift_score": 0.9545394984685418,
-      "confidence": 54.0
-    },
-    {
       "symbol": "ITC",
       "start_date": "2026-06-11",
       "completion_date": "2026-06-18",
@@ -1782,6 +1814,22 @@
       "close_score": 0.73684210526316,
       "drift_score": 0.6514762516046322,
       "confidence": 42.5
+    },
+    {
+      "symbol": "IIFL",
+      "start_date": "2026-06-11",
+      "completion_date": "2026-06-18",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 2251326.0,
+      "vol_surge_pct": 52.74784175688181,
+      "fwd_return_5b": 1.6250944822373221,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8729792147806004,
+      "drift_score": 0.9545394984685418,
+      "confidence": 54.0
     },
     {
       "symbol": "TATACONSUM",
@@ -1848,22 +1896,6 @@
       "confidence": 63.2
     },
     {
-      "symbol": "RELIANCE",
-      "start_date": "2026-05-25",
-      "completion_date": "2026-06-02",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 13769747.0,
-      "vol_surge_pct": 103.99410613606878,
-      "fwd_return_5b": -3.902327704244634,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.7577639751552866,
-      "drift_score": 0.9669838333113195,
-      "confidence": 49.7
-    },
-    {
       "symbol": "KAYNES",
       "start_date": "2026-05-25",
       "completion_date": "2026-06-02",
@@ -1878,6 +1910,22 @@
       "close_score": 0.7533206831119543,
       "drift_score": 1.0,
       "confidence": 60.8
+    },
+    {
+      "symbol": "RELIANCE",
+      "start_date": "2026-05-25",
+      "completion_date": "2026-06-02",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 13769747.0,
+      "vol_surge_pct": 103.99410613606878,
+      "fwd_return_5b": -3.902327704244634,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.7577639751552866,
+      "drift_score": 0.9669838333113195,
+      "confidence": 49.7
     },
     {
       "symbol": "IGL",
@@ -1896,22 +1944,6 @@
       "confidence": 87.9
     },
     {
-      "symbol": "RECLTD",
-      "start_date": "2026-05-13",
-      "completion_date": "2026-05-20",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 5287354.0,
-      "vol_surge_pct": 10.956254223274286,
-      "fwd_return_5b": 2.7627627627627596,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.7457627118644075,
-      "drift_score": 0.7457627118644075,
-      "confidence": 44.7
-    },
-    {
       "symbol": "GODREJCP",
       "start_date": "2026-05-13",
       "completion_date": "2026-05-20",
@@ -1928,20 +1960,20 @@
       "confidence": 47.0
     },
     {
-      "symbol": "JIOFIN",
+      "symbol": "RBLBANK",
       "start_date": "2026-05-13",
       "completion_date": "2026-05-20",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 16545557.0,
-      "vol_surge_pct": 20.69695201033357,
-      "fwd_return_5b": 3.5027911535347505,
+      "t_vol": 4998327.0,
+      "vol_surge_pct": 93.61083437014359,
+      "fwd_return_5b": 6.012176560121765,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
       "vol_score": 0.0,
-      "close_score": 0.8679817905918051,
-      "drift_score": 0.8992317905918062,
-      "confidence": 52.7
+      "close_score": 0.921135646687697,
+      "drift_score": 1.0,
+      "confidence": 56.8
     },
     {
       "symbol": "CDSL",
@@ -1960,20 +1992,36 @@
       "confidence": 56.6
     },
     {
-      "symbol": "RBLBANK",
+      "symbol": "JIOFIN",
       "start_date": "2026-05-13",
       "completion_date": "2026-05-20",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 4998327.0,
-      "vol_surge_pct": 93.61083437014359,
-      "fwd_return_5b": 6.012176560121765,
+      "t_vol": 16545557.0,
+      "vol_surge_pct": 20.69695201033357,
+      "fwd_return_5b": 3.5027911535347505,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
       "vol_score": 0.0,
-      "close_score": 0.921135646687697,
-      "drift_score": 1.0,
-      "confidence": 56.8
+      "close_score": 0.8679817905918051,
+      "drift_score": 0.8992317905918062,
+      "confidence": 52.7
+    },
+    {
+      "symbol": "RECLTD",
+      "start_date": "2026-05-13",
+      "completion_date": "2026-05-20",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 5287354.0,
+      "vol_surge_pct": 10.956254223274286,
+      "fwd_return_5b": 2.7627627627627596,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.7457627118644075,
+      "drift_score": 0.7457627118644075,
+      "confidence": 44.7
     },
     {
       "symbol": "BIOCON",
@@ -2024,22 +2072,6 @@
       "confidence": 90.5
     },
     {
-      "symbol": "PERSISTENT",
-      "start_date": "2026-05-07",
-      "completion_date": "2026-05-14",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 633097.0,
-      "vol_surge_pct": 23.611921939218817,
-      "fwd_return_5b": 9.836242654683723,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8677966101694936,
-      "drift_score": 0.9227382921829979,
-      "confidence": 53.2
-    },
-    {
       "symbol": "VOLTAS",
       "start_date": "2026-05-07",
       "completion_date": "2026-05-14",
@@ -2054,6 +2086,22 @@
       "close_score": 0.9095238095238106,
       "drift_score": 0.7256001038017431,
       "confidence": 50.9
+    },
+    {
+      "symbol": "PERSISTENT",
+      "start_date": "2026-05-07",
+      "completion_date": "2026-05-14",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 633097.0,
+      "vol_surge_pct": 23.611921939218817,
+      "fwd_return_5b": 9.836242654683723,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8677966101694936,
+      "drift_score": 0.9227382921829979,
+      "confidence": 53.2
     },
     {
       "symbol": "PERSISTENT",
@@ -2072,22 +2120,6 @@
       "confidence": 50.1
     },
     {
-      "symbol": "CROMPTON",
-      "start_date": "2026-05-05",
-      "completion_date": "2026-05-12",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 8247404.0,
-      "vol_surge_pct": 97.83540718107109,
-      "fwd_return_5b": 7.055486615848245,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.6327213722755756,
-      "close_score": 0.7361111111111132,
-      "drift_score": 0.7961111111111154,
-      "confidence": 70.7
-    },
-    {
       "symbol": "PIDILITIND",
       "start_date": "2026-05-05",
       "completion_date": "2026-05-12",
@@ -2102,6 +2134,22 @@
       "close_score": 0.9150943396226415,
       "drift_score": 0.6404464522986962,
       "confidence": 89.4
+    },
+    {
+      "symbol": "CROMPTON",
+      "start_date": "2026-05-05",
+      "completion_date": "2026-05-12",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 8247404.0,
+      "vol_surge_pct": 97.83540718107109,
+      "fwd_return_5b": 7.055486615848245,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.6327213722755756,
+      "close_score": 0.7361111111111132,
+      "drift_score": 0.7961111111111154,
+      "confidence": 70.7
     },
     {
       "symbol": "KEI",
@@ -2168,22 +2216,6 @@
       "confidence": 86.7
     },
     {
-      "symbol": "KEI",
-      "start_date": "2026-04-22",
-      "completion_date": "2026-04-29",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 367334.0,
-      "vol_surge_pct": 30.767587733975077,
-      "fwd_return_5b": -1.5744042794618214,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.9162967660114152,
-      "drift_score": 1.0,
-      "confidence": 56.7
-    },
-    {
       "symbol": "PGEL",
       "start_date": "2026-04-22",
       "completion_date": "2026-04-29",
@@ -2216,20 +2248,20 @@
       "confidence": 89.5
     },
     {
-      "symbol": "NUVAMA",
-      "start_date": "2026-04-21",
-      "completion_date": "2026-04-28",
+      "symbol": "KEI",
+      "start_date": "2026-04-22",
+      "completion_date": "2026-04-29",
       "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 514586.0,
-      "vol_surge_pct": 148.74728695660582,
-      "fwd_return_5b": -3.75825292026409,
+      "t_vol": 367334.0,
+      "vol_surge_pct": 30.767587733975077,
+      "fwd_return_5b": -1.5744042794618214,
       "win": true,
       "sentiment": "Bearish",
       "gauntlet_passed": true,
-      "vol_score": 0.21315767294185184,
-      "close_score": 0.9073033707865179,
+      "vol_score": 0.0,
+      "close_score": 0.9162967660114152,
       "drift_score": 1.0,
-      "confidence": 64.8
+      "confidence": 56.7
     },
     {
       "symbol": "HCLTECH",
@@ -2248,6 +2280,22 @@
       "confidence": 97.8
     },
     {
+      "symbol": "NUVAMA",
+      "start_date": "2026-04-21",
+      "completion_date": "2026-04-28",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 514586.0,
+      "vol_surge_pct": 148.74728695660582,
+      "fwd_return_5b": -3.75825292026409,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.21315767294185184,
+      "close_score": 0.9073033707865179,
+      "drift_score": 1.0,
+      "confidence": 64.8
+    },
+    {
       "symbol": "MANKIND",
       "start_date": "2026-04-20",
       "completion_date": "2026-04-27",
@@ -2264,22 +2312,6 @@
       "confidence": 52.4
     },
     {
-      "symbol": "YESBANK",
-      "start_date": "2026-04-15",
-      "completion_date": "2026-04-22",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 161480178.0,
-      "vol_surge_pct": 140.12366206263113,
-      "fwd_return_5b": 1.4007003501750932,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5640054025731231,
-      "close_score": 0.7733333333333311,
-      "drift_score": 0.5233333333333311,
-      "confidence": 64.0
-    },
-    {
       "symbol": "NBCC",
       "start_date": "2026-04-15",
       "completion_date": "2026-04-22",
@@ -2294,6 +2326,22 @@
       "close_score": 0.8124999999999992,
       "drift_score": 0.7740384615384573,
       "confidence": 49.6
+    },
+    {
+      "symbol": "YESBANK",
+      "start_date": "2026-04-15",
+      "completion_date": "2026-04-22",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 161480178.0,
+      "vol_surge_pct": 140.12366206263113,
+      "fwd_return_5b": 1.4007003501750932,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5640054025731231,
+      "close_score": 0.7733333333333311,
+      "drift_score": 0.5233333333333311,
+      "confidence": 64.0
     },
     {
       "symbol": "INOXWIND",
@@ -2376,22 +2424,6 @@
       "confidence": 55.9
     },
     {
-      "symbol": "BHEL",
-      "start_date": "2026-04-08",
-      "completion_date": "2026-04-16",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 31642983.0,
-      "vol_surge_pct": 80.71360524664253,
-      "fwd_return_5b": 9.163810386082918,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 1.0,
-      "close_score": 0.7795823665893266,
-      "drift_score": 0.5920823665893287,
-      "confidence": 83.0
-    },
-    {
       "symbol": "NMDC",
       "start_date": "2026-04-08",
       "completion_date": "2026-04-16",
@@ -2408,36 +2440,20 @@
       "confidence": 52.2
     },
     {
-      "symbol": "MUTHOOTFIN",
-      "start_date": "2026-04-02",
-      "completion_date": "2026-04-10",
+      "symbol": "BHEL",
+      "start_date": "2026-04-08",
+      "completion_date": "2026-04-16",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 756759.0,
-      "vol_surge_pct": 15.08854907268704,
-      "fwd_return_5b": 0.6743333613139681,
+      "t_vol": 31642983.0,
+      "vol_surge_pct": 80.71360524664253,
+      "fwd_return_5b": 9.163810386082918,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8969072164948455,
-      "drift_score": 0.7845883759151301,
-      "confidence": 51.6
-    },
-    {
-      "symbol": "IDFCFIRSTB",
-      "start_date": "2026-04-02",
-      "completion_date": "2026-04-10",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 41063566.0,
-      "vol_surge_pct": 58.49466915933792,
-      "fwd_return_5b": 3.504002416553402,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.10713319661533593,
-      "close_score": 0.9009433962264146,
-      "drift_score": 0.5345466350928108,
-      "confidence": 51.0
+      "vol_score": 1.0,
+      "close_score": 0.7795823665893266,
+      "drift_score": 0.5920823665893287,
+      "confidence": 83.0
     },
     {
       "symbol": "ADANIGREEN",
@@ -2456,20 +2472,36 @@
       "confidence": 88.5
     },
     {
-      "symbol": "DMART",
-      "start_date": "2026-03-30",
-      "completion_date": "2026-04-08",
+      "symbol": "IDFCFIRSTB",
+      "start_date": "2026-04-02",
+      "completion_date": "2026-04-10",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 2710202.0,
-      "vol_surge_pct": 55.89285724557278,
-      "fwd_return_5b": 2.3919611792711954,
+      "t_vol": 41063566.0,
+      "vol_surge_pct": 58.49466915933792,
+      "fwd_return_5b": 3.504002416553402,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 1.0,
-      "close_score": 0.8963707914298217,
-      "drift_score": 0.818109921864603,
-      "confidence": 92.2
+      "vol_score": 0.10713319661533593,
+      "close_score": 0.9009433962264146,
+      "drift_score": 0.5345466350928108,
+      "confidence": 51.0
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "start_date": "2026-04-02",
+      "completion_date": "2026-04-10",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 756759.0,
+      "vol_surge_pct": 15.08854907268704,
+      "fwd_return_5b": 0.6743333613139681,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8969072164948455,
+      "drift_score": 0.7845883759151301,
+      "confidence": 51.6
     },
     {
       "symbol": "BDL",
@@ -2486,6 +2518,22 @@
       "close_score": 0.8736951983298548,
       "drift_score": 1.0,
       "confidence": 94.9
+    },
+    {
+      "symbol": "DMART",
+      "start_date": "2026-03-30",
+      "completion_date": "2026-04-08",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 2710202.0,
+      "vol_surge_pct": 55.89285724557278,
+      "fwd_return_5b": 2.3919611792711954,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 1.0,
+      "close_score": 0.8963707914298217,
+      "drift_score": 0.818109921864603,
+      "confidence": 92.2
     },
     {
       "symbol": "LTIM",
@@ -2520,22 +2568,6 @@
       "confidence": 91.5
     },
     {
-      "symbol": "KEI",
-      "start_date": "2026-03-18",
-      "completion_date": "2026-03-25",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 434290.0,
-      "vol_surge_pct": 13.813318797319575,
-      "fwd_return_5b": -3.765490943755958,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8193548387096774,
-      "drift_score": 1.0,
-      "confidence": 52.8
-    },
-    {
       "symbol": "COLPAL",
       "start_date": "2026-03-18",
       "completion_date": "2026-03-25",
@@ -2550,6 +2582,22 @@
       "close_score": 0.8650190114068419,
       "drift_score": 0.8394715661513659,
       "confidence": 51.4
+    },
+    {
+      "symbol": "KEI",
+      "start_date": "2026-03-18",
+      "completion_date": "2026-03-25",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 434290.0,
+      "vol_surge_pct": 13.813318797319575,
+      "fwd_return_5b": -3.765490943755958,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8193548387096774,
+      "drift_score": 1.0,
+      "confidence": 52.8
     },
     {
       "symbol": "OFSS",
@@ -2600,6 +2648,22 @@
       "confidence": 96.7
     },
     {
+      "symbol": "DELHIVERY",
+      "start_date": "2026-03-04",
+      "completion_date": "2026-03-11",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 1604071.0,
+      "vol_surge_pct": 47.05940056694207,
+      "fwd_return_5b": 1.1006101208278556,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8968750000000014,
+      "drift_score": 0.9460275423728843,
+      "confidence": 54.8
+    },
+    {
       "symbol": "JSWSTEEL",
       "start_date": "2026-03-04",
       "completion_date": "2026-03-11",
@@ -2632,22 +2696,6 @@
       "confidence": 55.5
     },
     {
-      "symbol": "DELHIVERY",
-      "start_date": "2026-03-04",
-      "completion_date": "2026-03-11",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 1604071.0,
-      "vol_surge_pct": 47.05940056694207,
-      "fwd_return_5b": 1.1006101208278556,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8968750000000014,
-      "drift_score": 0.9460275423728843,
-      "confidence": 54.8
-    },
-    {
       "symbol": "ICICIPRULI",
       "start_date": "2026-02-26",
       "completion_date": "2026-03-06",
@@ -2662,22 +2710,6 @@
       "close_score": 0.7982300884955736,
       "drift_score": 0.9951997854652699,
       "confidence": 91.8
-    },
-    {
-      "symbol": "MCX",
-      "start_date": "2026-02-25",
-      "completion_date": "2026-03-05",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 2765633.0,
-      "vol_surge_pct": 2.829563964869708,
-      "fwd_return_5b": 0.9672997846093526,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8994475138121557,
-      "drift_score": 0.8209351171179426,
-      "confidence": 52.4
     },
     {
       "symbol": "IDEA",
@@ -2710,6 +2742,22 @@
       "close_score": 0.8765432098765435,
       "drift_score": 1.0,
       "confidence": 55.1
+    },
+    {
+      "symbol": "MCX",
+      "start_date": "2026-02-25",
+      "completion_date": "2026-03-05",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 2765633.0,
+      "vol_surge_pct": 2.829563964869708,
+      "fwd_return_5b": 0.9672997846093526,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8994475138121557,
+      "drift_score": 0.8209351171179426,
+      "confidence": 52.4
     },
     {
       "symbol": "CDSL",
@@ -2792,22 +2840,6 @@
       "confidence": 56.1
     },
     {
-      "symbol": "TATATECH",
-      "start_date": "2026-02-05",
-      "completion_date": "2026-02-12",
-      "trigger_pattern": "Contested Bullish Divergence",
-      "t_vol": 2055179.0,
-      "vol_surge_pct": 299.98968486282814,
-      "fwd_return_5b": -2.814152094347288,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.9078937962925657,
-      "close_score": 0.1736334405144686,
-      "drift_score": 0.5443558739745421,
-      "confidence": 54.1
-    },
-    {
       "symbol": "BAJFINANCE",
       "start_date": "2026-02-05",
       "completion_date": "2026-02-12",
@@ -2838,6 +2870,22 @@
       "close_score": 0.7608142493638677,
       "drift_score": 0.8557509582246272,
       "confidence": 47.5
+    },
+    {
+      "symbol": "TATATECH",
+      "start_date": "2026-02-05",
+      "completion_date": "2026-02-12",
+      "trigger_pattern": "Contested Bullish Divergence",
+      "t_vol": 2055179.0,
+      "vol_surge_pct": 299.98968486282814,
+      "fwd_return_5b": -2.814152094347288,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.9078937962925657,
+      "close_score": 0.1736334405144686,
+      "drift_score": 0.5443558739745421,
+      "confidence": 54.1
     },
     {
       "symbol": "TCS",
@@ -3016,22 +3064,6 @@
       "confidence": 66.1
     },
     {
-      "symbol": "IGL",
-      "start_date": "2026-01-02",
-      "completion_date": "2026-01-09",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 1163937.0,
-      "vol_surge_pct": 59.99925769522616,
-      "fwd_return_5b": -3.7520740780388686,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.9309576837416478,
-      "drift_score": 1.0,
-      "confidence": 77.2
-    },
-    {
       "symbol": "ULTRACEMCO",
       "start_date": "2026-01-02",
       "completion_date": "2026-01-09",
@@ -3046,6 +3078,22 @@
       "close_score": 0.8937007874015748,
       "drift_score": 0.8702108545156687,
       "confidence": 73.2
+    },
+    {
+      "symbol": "IGL",
+      "start_date": "2026-01-02",
+      "completion_date": "2026-01-09",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 1163937.0,
+      "vol_surge_pct": 59.99925769522616,
+      "fwd_return_5b": -3.7520740780388686,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.9309576837416478,
+      "drift_score": 1.0,
+      "confidence": 77.2
     },
     {
       "symbol": "INOXWIND",
@@ -3174,38 +3222,6 @@
       "close_score": 0.7793427230046922,
       "drift_score": 0.7746698258084295,
       "confidence": 66.7
-    },
-    {
-      "symbol": "KEI",
-      "start_date": "2025-12-10",
-      "completion_date": "2025-12-17",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 249915.0,
-      "vol_surge_pct": 114.2912265056935,
-      "fwd_return_5b": 8.157599961038327,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.8618473895582344,
-      "drift_score": 1.0,
-      "confidence": 74.5
-    },
-    {
-      "symbol": "PNB",
-      "start_date": "2025-12-10",
-      "completion_date": "2025-12-17",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 14403309.0,
-      "vol_surge_pct": 17.395556832844548,
-      "fwd_return_5b": 1.6592642252576923,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.713541666666661,
-      "drift_score": 0.9981570512820455,
-      "confidence": 68.5
     }
   ],
   "completions_weekly": [
@@ -3226,22 +3242,6 @@
       "confidence": 28.1
     },
     {
-      "symbol": "TORNTPHARM",
-      "start_date": "2026-08-30",
-      "completion_date": "2026-10-04",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 1801975.0,
-      "vol_surge_pct": 57.28281011197609,
-      "fwd_return_5b": -5.095127220858778,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.0,
-      "close_score": 0.8600823045267489,
-      "drift_score": 1.0,
-      "confidence": 54.4
-    },
-    {
       "symbol": "NESTLEIND",
       "start_date": "2026-08-30",
       "completion_date": "2026-10-04",
@@ -3256,22 +3256,6 @@
       "close_score": 0.9287622439893143,
       "drift_score": 0.7944010105091354,
       "confidence": 53.0
-    },
-    {
-      "symbol": "TORNTPOWER",
-      "start_date": "2026-08-30",
-      "completion_date": "2026-10-04",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 5183561.0,
-      "vol_surge_pct": 280.54706805644673,
-      "fwd_return_5b": 2.518303966529886,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 1.0,
-      "close_score": 0.7795950155763227,
-      "drift_score": 1.0,
-      "confidence": 91.2
     },
     {
       "symbol": "TVSMOTOR",
@@ -3290,20 +3274,36 @@
       "confidence": 52.6
     },
     {
-      "symbol": "NIFTY50",
-      "start_date": "2026-07-05",
-      "completion_date": "2026-09-06",
+      "symbol": "TORNTPOWER",
+      "start_date": "2026-08-30",
+      "completion_date": "2026-10-04",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 1479400.0,
-      "vol_surge_pct": 17.805383022774322,
-      "fwd_return_5b": 8.660797456797106,
+      "t_vol": 5183561.0,
+      "vol_surge_pct": 280.54706805644673,
+      "fwd_return_5b": 2.518303966529886,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 0.3843310641682458,
-      "close_score": 1.0,
+      "vol_score": 1.0,
+      "close_score": 0.7795950155763227,
       "drift_score": 1.0,
-      "confidence": 75.4
+      "confidence": 91.2
+    },
+    {
+      "symbol": "TORNTPHARM",
+      "start_date": "2026-08-30",
+      "completion_date": "2026-10-04",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 1801975.0,
+      "vol_surge_pct": 57.28281011197609,
+      "fwd_return_5b": -5.095127220858778,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.8600823045267489,
+      "drift_score": 1.0,
+      "confidence": 54.4
     },
     {
       "symbol": "PNBHOUSING",
@@ -3370,22 +3370,6 @@
       "confidence": 50.2
     },
     {
-      "symbol": "ALKEM",
-      "start_date": "2026-07-12",
-      "completion_date": "2026-08-16",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 1091719.0,
-      "vol_surge_pct": 100.46695850808317,
-      "fwd_return_5b": -5.225409836065574,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.6947162393198216,
-      "close_score": 0.7840909090909091,
-      "drift_score": 0.9622235872235871,
-      "confidence": 78.4
-    },
-    {
       "symbol": "MAXHEALTH",
       "start_date": "2026-07-12",
       "completion_date": "2026-08-16",
@@ -3400,6 +3384,22 @@
       "close_score": 0.7797468354430368,
       "drift_score": 0.599428291643263,
       "confidence": 43.2
+    },
+    {
+      "symbol": "ALKEM",
+      "start_date": "2026-07-12",
+      "completion_date": "2026-08-16",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 1091719.0,
+      "vol_surge_pct": 100.46695850808317,
+      "fwd_return_5b": -5.225409836065574,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.6947162393198216,
+      "close_score": 0.7840909090909091,
+      "drift_score": 0.9622235872235871,
+      "confidence": 78.4
     },
     {
       "symbol": "PATANJALI",
@@ -3450,20 +3450,20 @@
       "confidence": 64.0
     },
     {
-      "symbol": "COFORGE",
+      "symbol": "INFY",
       "start_date": "2026-06-14",
       "completion_date": "2026-07-19",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 24258209.0,
-      "vol_surge_pct": 160.52753955778792,
-      "fwd_return_5b": 25.411031556616276,
+      "trigger_pattern": "Contested Bullish Divergence",
+      "t_vol": 86754290.0,
+      "vol_surge_pct": 88.79780374269058,
+      "fwd_return_5b": -5.070679434564515,
       "win": true,
-      "sentiment": "Bullish",
+      "sentiment": "Bearish",
       "gauntlet_passed": true,
-      "vol_score": 0.4095517622468665,
-      "close_score": 0.7120200333889816,
-      "drift_score": 1.0,
-      "confidence": 64.9
+      "vol_score": 0.31066867523494546,
+      "close_score": 0.16150943396226483,
+      "drift_score": 0.5808115059360915,
+      "confidence": 30.5
     },
     {
       "symbol": "ICICIGI",
@@ -3482,36 +3482,20 @@
       "confidence": 63.5
     },
     {
-      "symbol": "INFY",
+      "symbol": "COFORGE",
       "start_date": "2026-06-14",
       "completion_date": "2026-07-19",
-      "trigger_pattern": "Contested Bullish Divergence",
-      "t_vol": 86754290.0,
-      "vol_surge_pct": 88.79780374269058,
-      "fwd_return_5b": -5.070679434564515,
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 24258209.0,
+      "vol_surge_pct": 160.52753955778792,
+      "fwd_return_5b": 25.411031556616276,
       "win": true,
-      "sentiment": "Bearish",
+      "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 0.31066867523494546,
-      "close_score": 0.16150943396226483,
-      "drift_score": 0.5808115059360915,
-      "confidence": 30.5
-    },
-    {
-      "symbol": "NIFTY50",
-      "start_date": "2026-05-03",
-      "completion_date": "2026-07-05",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 1521700.0,
-      "vol_surge_pct": 28.207936641671584,
-      "fwd_return_5b": -8.611336027512907,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.9304317515347511,
-      "drift_score": 0.5586995410530372,
-      "confidence": 68.4
+      "vol_score": 0.4095517622468665,
+      "close_score": 0.7120200333889816,
+      "drift_score": 1.0,
+      "confidence": 64.9
     },
     {
       "symbol": "INFY",
@@ -3562,20 +3546,20 @@
       "confidence": 93.4
     },
     {
-      "symbol": "MANAPPURAM",
+      "symbol": "ICICIPRULI",
       "start_date": "2026-05-03",
       "completion_date": "2026-06-07",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 29929592.0,
-      "vol_surge_pct": 96.61373067059662,
-      "fwd_return_5b": 10.739779364049326,
+      "t_vol": 7872781.0,
+      "vol_surge_pct": 93.68697709765534,
+      "fwd_return_5b": 5.607863424728406,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
-      "vol_score": 0.21911781363225113,
-      "close_score": 0.89908256880734,
-      "drift_score": 0.8144671841919537,
-      "confidence": 61.0
+      "vol_score": 0.24307289884303307,
+      "close_score": 0.9147982062780269,
+      "drift_score": 1.0,
+      "confidence": 66.3
     },
     {
       "symbol": "APOLLOHOSP",
@@ -3594,22 +3578,6 @@
       "confidence": 66.8
     },
     {
-      "symbol": "ICICIPRULI",
-      "start_date": "2026-05-03",
-      "completion_date": "2026-06-07",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 7872781.0,
-      "vol_surge_pct": 93.68697709765534,
-      "fwd_return_5b": 5.607863424728406,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.24307289884303307,
-      "close_score": 0.9147982062780269,
-      "drift_score": 1.0,
-      "confidence": 66.3
-    },
-    {
       "symbol": "UNOMINDA",
       "start_date": "2026-05-03",
       "completion_date": "2026-06-07",
@@ -3626,22 +3594,6 @@
       "confidence": 63.5
     },
     {
-      "symbol": "COFORGE",
-      "start_date": "2026-05-03",
-      "completion_date": "2026-06-07",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 45619317.0,
-      "vol_surge_pct": 710.7545301720897,
-      "fwd_return_5b": 4.757924068268893,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 1.0,
-      "close_score": 0.9739973556632874,
-      "drift_score": 0.9334568151227468,
-      "confidence": 97.6
-    },
-    {
       "symbol": "DELHIVERY",
       "start_date": "2026-05-03",
       "completion_date": "2026-06-07",
@@ -3656,6 +3608,38 @@
       "close_score": 0.7876106194690272,
       "drift_score": 0.5542772861356927,
       "confidence": 59.4
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "start_date": "2026-05-03",
+      "completion_date": "2026-06-07",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 29929592.0,
+      "vol_surge_pct": 96.61373067059662,
+      "fwd_return_5b": 10.739779364049326,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.21911781363225113,
+      "close_score": 0.89908256880734,
+      "drift_score": 0.8144671841919537,
+      "confidence": 61.0
+    },
+    {
+      "symbol": "COFORGE",
+      "start_date": "2026-05-03",
+      "completion_date": "2026-06-07",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 45619317.0,
+      "vol_surge_pct": 710.7545301720897,
+      "fwd_return_5b": 4.757924068268893,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 1.0,
+      "close_score": 0.9739973556632874,
+      "drift_score": 0.9334568151227468,
+      "confidence": 97.6
     },
     {
       "symbol": "IIFL",
@@ -3690,52 +3674,20 @@
       "confidence": 34.6
     },
     {
-      "symbol": "TATACONSUM",
+      "symbol": "ADANIGREEN",
       "start_date": "2026-04-05",
       "completion_date": "2026-05-10",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 9219249.0,
-      "vol_surge_pct": 61.81056196541781,
-      "fwd_return_5b": 4.914130249957486,
+      "t_vol": 46999941.0,
+      "vol_surge_pct": 192.37164713061753,
+      "fwd_return_5b": 12.531346806313623,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
       "vol_score": 0.5,
-      "close_score": 0.9712722298221627,
-      "drift_score": 0.6162353747853097,
-      "confidence": 71.2
-    },
-    {
-      "symbol": "EXIDEIND",
-      "start_date": "2026-04-05",
-      "completion_date": "2026-05-10",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 13133900.0,
-      "vol_surge_pct": 137.44302969054795,
-      "fwd_return_5b": 10.296756383712909,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.9425625920471284,
-      "drift_score": 0.6445169894412665,
-      "confidence": 70.6
-    },
-    {
-      "symbol": "MANAPPURAM",
-      "start_date": "2026-04-05",
-      "completion_date": "2026-05-10",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 19594344.0,
-      "vol_surge_pct": 35.86838929097971,
-      "fwd_return_5b": 2.9746835443037902,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.8212290502793304,
-      "drift_score": 0.7105420273785654,
-      "confidence": 67.1
+      "close_score": 0.9896417781614152,
+      "drift_score": 0.6179710759822391,
+      "confidence": 71.9
     },
     {
       "symbol": "MOTHERSON",
@@ -3754,20 +3706,20 @@
       "confidence": 78.3
     },
     {
-      "symbol": "TIINDIA",
+      "symbol": "EXIDEIND",
       "start_date": "2026-04-05",
       "completion_date": "2026-05-10",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 1381965.0,
-      "vol_surge_pct": 31.272156299513277,
-      "fwd_return_5b": 3.016591251885369,
+      "t_vol": 13133900.0,
+      "vol_surge_pct": 137.44302969054795,
+      "fwd_return_5b": 10.296756383712909,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
       "vol_score": 0.5,
-      "close_score": 0.8142511241784856,
-      "drift_score": 0.7748675625346494,
-      "confidence": 68.1
+      "close_score": 0.9425625920471284,
+      "drift_score": 0.6445169894412665,
+      "confidence": 70.6
     },
     {
       "symbol": "ABB",
@@ -3786,20 +3738,52 @@
       "confidence": 70.0
     },
     {
-      "symbol": "ADANIGREEN",
+      "symbol": "TIINDIA",
       "start_date": "2026-04-05",
       "completion_date": "2026-05-10",
       "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 46999941.0,
-      "vol_surge_pct": 192.37164713061753,
-      "fwd_return_5b": 12.531346806313623,
+      "t_vol": 1381965.0,
+      "vol_surge_pct": 31.272156299513277,
+      "fwd_return_5b": 3.016591251885369,
       "win": true,
       "sentiment": "Bullish",
       "gauntlet_passed": true,
       "vol_score": 0.5,
-      "close_score": 0.9896417781614152,
-      "drift_score": 0.6179710759822391,
-      "confidence": 71.9
+      "close_score": 0.8142511241784856,
+      "drift_score": 0.7748675625346494,
+      "confidence": 68.1
+    },
+    {
+      "symbol": "MANAPPURAM",
+      "start_date": "2026-04-05",
+      "completion_date": "2026-05-10",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 19594344.0,
+      "vol_surge_pct": 35.86838929097971,
+      "fwd_return_5b": 2.9746835443037902,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.8212290502793304,
+      "drift_score": 0.7105420273785654,
+      "confidence": 67.1
+    },
+    {
+      "symbol": "TATACONSUM",
+      "start_date": "2026-04-05",
+      "completion_date": "2026-05-10",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 9219249.0,
+      "vol_surge_pct": 61.81056196541781,
+      "fwd_return_5b": 4.914130249957486,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.9712722298221627,
+      "drift_score": 0.6162353747853097,
+      "confidence": 71.2
     },
     {
       "symbol": "BANKBARODA",
@@ -3818,6 +3802,22 @@
       "confidence": 75.0
     },
     {
+      "symbol": "KAYNES",
+      "start_date": "2026-03-08",
+      "completion_date": "2026-04-12",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 6544674.0,
+      "vol_surge_pct": 38.4746631639683,
+      "fwd_return_5b": -16.02546005184406,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.9557562076749437,
+      "drift_score": 1.0,
+      "confidence": 78.2
+    },
+    {
       "symbol": "AMBUJACEM",
       "start_date": "2026-03-08",
       "completion_date": "2026-04-12",
@@ -3832,22 +3832,6 @@
       "close_score": 0.979765708200212,
       "drift_score": 0.5929104669356524,
       "confidence": 71.0
-    },
-    {
-      "symbol": "UNIONBANK",
-      "start_date": "2026-03-08",
-      "completion_date": "2026-04-12",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 78320137.0,
-      "vol_surge_pct": 2.694027286746592,
-      "fwd_return_5b": -14.331058562132998,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.95997191011236,
-      "drift_score": 0.5092143343547848,
-      "confidence": 68.6
     },
     {
       "symbol": "MOTHERSON",
@@ -3866,22 +3850,6 @@
       "confidence": 68.8
     },
     {
-      "symbol": "LICI",
-      "start_date": "2026-03-08",
-      "completion_date": "2026-04-12",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 5140702.0,
-      "vol_surge_pct": 17.782256761874727,
-      "fwd_return_5b": -0.056366255401771835,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.9546247818499123,
-      "drift_score": 0.6138840411091698,
-      "confidence": 70.5
-    },
-    {
       "symbol": "GODREJCP",
       "start_date": "2026-03-08",
       "completion_date": "2026-04-12",
@@ -3896,6 +3864,38 @@
       "close_score": 0.9737638748738634,
       "drift_score": 0.5027817320167196,
       "confidence": 69.0
+    },
+    {
+      "symbol": "UNIONBANK",
+      "start_date": "2026-03-08",
+      "completion_date": "2026-04-12",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 78320137.0,
+      "vol_surge_pct": 2.694027286746592,
+      "fwd_return_5b": -14.331058562132998,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.95997191011236,
+      "drift_score": 0.5092143343547848,
+      "confidence": 68.6
+    },
+    {
+      "symbol": "SHREECEM",
+      "start_date": "2026-03-08",
+      "completion_date": "2026-04-12",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 240933.0,
+      "vol_surge_pct": 96.79727511088241,
+      "fwd_return_5b": -0.5957271980279375,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.9369627507163324,
+      "drift_score": 0.5160005514036177,
+      "confidence": 67.8
     },
     {
       "symbol": "KALYANKJIL",
@@ -3930,6 +3930,22 @@
       "confidence": 69.6
     },
     {
+      "symbol": "LICI",
+      "start_date": "2026-03-08",
+      "completion_date": "2026-04-12",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 5140702.0,
+      "vol_surge_pct": 17.782256761874727,
+      "fwd_return_5b": -0.056366255401771835,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.9546247818499123,
+      "drift_score": 0.6138840411091698,
+      "confidence": 70.5
+    },
+    {
       "symbol": "PATANJALI",
       "start_date": "2026-03-08",
       "completion_date": "2026-04-12",
@@ -3944,38 +3960,6 @@
       "close_score": 0.9366053169734146,
       "drift_score": 0.909621189989287,
       "confidence": 75.7
-    },
-    {
-      "symbol": "SHREECEM",
-      "start_date": "2026-03-08",
-      "completion_date": "2026-04-12",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 240933.0,
-      "vol_surge_pct": 96.79727511088241,
-      "fwd_return_5b": -0.5957271980279375,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.9369627507163324,
-      "drift_score": 0.5160005514036177,
-      "confidence": 67.8
-    },
-    {
-      "symbol": "KAYNES",
-      "start_date": "2026-03-08",
-      "completion_date": "2026-04-12",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 6544674.0,
-      "vol_surge_pct": 38.4746631639683,
-      "fwd_return_5b": -16.02546005184406,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.9557562076749437,
-      "drift_score": 1.0,
-      "confidence": 78.2
     },
     {
       "symbol": "POLYCAB",
@@ -3994,20 +3978,20 @@
       "confidence": 65.7
     },
     {
-      "symbol": "COFORGE",
+      "symbol": "TCS",
       "start_date": "2026-02-08",
       "completion_date": "2026-03-15",
       "trigger_pattern": "Contested Bullish Divergence",
-      "t_vol": 24518906.0,
-      "vol_surge_pct": 118.03478930514761,
-      "fwd_return_5b": -0.0367073506469754,
+      "t_vol": 31072485.0,
+      "vol_surge_pct": 19.216738456363004,
+      "fwd_return_5b": -0.8587429993777149,
       "win": true,
       "sentiment": "Bearish",
       "gauntlet_passed": true,
       "vol_score": 0.5,
-      "close_score": 0.11407468198604821,
-      "drift_score": 0.5491054106954426,
-      "confidence": 35.5
+      "close_score": 0.2512892639474914,
+      "drift_score": 0.6923030888322843,
+      "confidence": 43.9
     },
     {
       "symbol": "LAURUSLABS",
@@ -4026,20 +4010,20 @@
       "confidence": 71.1
     },
     {
-      "symbol": "TCS",
+      "symbol": "COFORGE",
       "start_date": "2026-02-08",
       "completion_date": "2026-03-15",
       "trigger_pattern": "Contested Bullish Divergence",
-      "t_vol": 31072485.0,
-      "vol_surge_pct": 19.216738456363004,
-      "fwd_return_5b": -0.8587429993777149,
+      "t_vol": 24518906.0,
+      "vol_surge_pct": 118.03478930514761,
+      "fwd_return_5b": -0.0367073506469754,
       "win": true,
       "sentiment": "Bearish",
       "gauntlet_passed": true,
       "vol_score": 0.5,
-      "close_score": 0.2512892639474914,
-      "drift_score": 0.6923030888322843,
-      "confidence": 43.9
+      "close_score": 0.11407468198604821,
+      "drift_score": 0.5491054106954426,
+      "confidence": 35.5
     },
     {
       "symbol": "KPITTECH",
@@ -4090,12 +4074,28 @@
       "confidence": 69.3
     },
     {
+      "symbol": "APLAPOLLO",
+      "start_date": "2025-12-14",
+      "completion_date": "2026-01-18",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 2970913.0,
+      "vol_surge_pct": 233.64025542026877,
+      "fwd_return_5b": 15.72628433039625,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.9727891156462568,
+      "drift_score": 0.6627000948747391,
+      "confidence": 72.2
+    },
+    {
       "symbol": "JSWSTEEL",
       "start_date": "2025-12-14",
       "completion_date": "2026-01-18",
       "trigger_pattern": "Bearish Impulse Convergence",
       "t_vol": 7002879.0,
-      "vol_surge_pct": 47.222981393620046,
+      "vol_surge_pct": 341.3664507801411,
       "fwd_return_5b": -1.4570875094752764,
       "win": true,
       "sentiment": "Bearish",
@@ -4104,22 +4104,6 @@
       "close_score": 0.8704453441295571,
       "drift_score": 1.0,
       "confidence": 74.8
-    },
-    {
-      "symbol": "APLAPOLLO",
-      "start_date": "2025-12-14",
-      "completion_date": "2026-01-18",
-      "trigger_pattern": "Bullish Impulse Convergence",
-      "t_vol": 2970913.0,
-      "vol_surge_pct": 77.79943564531236,
-      "fwd_return_5b": 15.72628433039625,
-      "win": true,
-      "sentiment": "Bullish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.9727891156462568,
-      "drift_score": 0.9681680435575302,
-      "confidence": 78.3
     }
   ],
   "completions_monthly": [
@@ -4130,7 +4114,7 @@
       "trigger_pattern": "Bearish Impulse Convergence",
       "t_vol": 11478081.0,
       "vol_surge_pct": 53.121499411490916,
-      "fwd_return_5b": -16.64195904024598,
+      "fwd_return_5b": -17.207489156097296,
       "win": true,
       "sentiment": "Bearish",
       "gauntlet_passed": true,
@@ -4138,6 +4122,22 @@
       "close_score": 0.9519650655021834,
       "drift_score": 1.0,
       "confidence": 78.1
+    },
+    {
+      "symbol": "INFY",
+      "start_date": "2026-01-31",
+      "completion_date": "2026-06-30",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 351361060.0,
+      "vol_surge_pct": 156.75537870971618,
+      "fwd_return_5b": -0.6297481007596916,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.5,
+      "close_score": 0.9223970683336926,
+      "drift_score": 0.9444890430857218,
+      "confidence": 75.8
     },
     {
       "symbol": "TECHM",
@@ -4170,22 +4170,6 @@
       "close_score": 0.9697219022544018,
       "drift_score": 0.5961022703525615,
       "confidence": 70.7
-    },
-    {
-      "symbol": "INFY",
-      "start_date": "2026-01-31",
-      "completion_date": "2026-06-30",
-      "trigger_pattern": "Bearish Impulse Convergence",
-      "t_vol": 351361060.0,
-      "vol_surge_pct": 156.75537870971618,
-      "fwd_return_5b": -0.6297481007596916,
-      "win": true,
-      "sentiment": "Bearish",
-      "gauntlet_passed": true,
-      "vol_score": 0.5,
-      "close_score": 0.9223970683336926,
-      "drift_score": 0.9444890430857218,
-      "confidence": 75.8
     }
   ]
 }
