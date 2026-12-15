@@ -1,6 +1,6 @@
 {
   "schema_version": "2",
-  "generated_at": "2026-12-15T02:34:26.182840Z",
+  "generated_at": "2026-12-15T09:07:52.509388Z",
   "extraction_list": [
     "360ONE",
     "ABB",
@@ -137,6 +137,9 @@
     "NCC",
     "NESTLEIND",
     "NHPC",
+    "NIFTY50",
+    "NIFTYBANK",
+    "NIFTYMIDCAP50",
     "NMDC",
     "NTPC",
     "NUVAMA",
@@ -166,6 +169,7 @@
     "RELIANCE",
     "RVNL",
     "SAIL",
+    "SAMMAANCAP",
     "SBICARD",
     "SBILIFE",
     "SBIN",
@@ -280,6 +284,7 @@
     "PNB",
     "INDUSTOWER",
     "INDHOTEL",
+    "NIFTYBANK",
     "TATATECH",
     "AUBANK",
     "SUNPHARMA",
@@ -287,6 +292,7 @@
     "AMBUJACEM",
     "NHPC",
     "YESBANK",
+    "SAMMAANCAP",
     "KOTAKBANK",
     "ITC",
     "TATASTEEL",
@@ -329,6 +335,7 @@
     "MFSL",
     "MARICO",
     "PAYTM",
+    "NIFTY50",
     "OFSS",
     "PNBHOUSING",
     "HDFCAMC",
@@ -353,6 +360,7 @@
     "ASHOKLEY",
     "INOXWIND",
     "SAIL",
+    "NIFTYMIDCAP50",
     "HINDALCO",
     "COFORGE",
     "PGEL",
@@ -438,6 +446,7 @@
     "LODHA",
     "NHPC",
     "YESBANK",
+    "SAMMAANCAP",
     "MARUTI",
     "TRENT",
     "INDIGO",
@@ -527,24 +536,24 @@
     "ADANIENSOL"
   ],
   "stage_statistics": {
-    "extraction_count": 204,
-    "vsa": 204,
-    "trending": 53,
+    "extraction_count": 208,
+    "vsa": 208,
+    "trending": 54,
     "anomaly": 13,
     "ticker": 6,
     "triggers": 41,
     "eigen_filter": 26,
-    "monthly_eigen": 59,
+    "monthly_eigen": 61,
     "weekly_eigen": 6,
-    "volume_trap": 20,
-    "weekly_volume_trap": 7,
+    "volume_trap": 21,
+    "weekly_volume_trap": 8,
     "monthly_volume_trap": 10,
-    "age_again": 79,
-    "weekly_age_again": 56,
-    "monthly_age_again": 56,
+    "age_again": 81,
+    "weekly_age_again": 57,
+    "monthly_age_again": 57,
     "gap_momentum": 31,
     "gap_up_expansion": 28,
-    "gap_up_rejection": 44
+    "gap_up_rejection": 45
   },
   "consensus": [
     {
@@ -566,34 +575,16 @@
       "label": "Cautious Bullish"
     },
     {
+      "symbol": "MFSL",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": 65,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
       "symbol": "PIDILITIND",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bullish",
-      "score_pct": 65,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "AUBANK",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bullish",
-      "score_pct": 65,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "LAURUSLABS",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bullish",
-      "score_pct": 65,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "TORNTPHARM",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bullish",
@@ -611,7 +602,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "LUPIN",
+      "symbol": "SIEMENS",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bullish",
@@ -629,7 +620,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "MFSL",
+      "symbol": "AUBANK",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bullish",
@@ -638,7 +629,16 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "SIEMENS",
+      "symbol": "LUPIN",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": 65,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "TORNTPHARM",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bullish",
@@ -656,7 +656,16 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "ZYDUSLIFE",
+      "symbol": "LAURUSLABS",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": 65,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "CANBK",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "Bullish",
       "daily_sentiment": "Bearish",
@@ -665,7 +674,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "CANBK",
+      "symbol": "ZYDUSLIFE",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "Bullish",
       "daily_sentiment": "Bearish",
@@ -683,34 +692,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "ASTRAL",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "AMBER",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "M&M",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "AUROPHARMA",
+      "symbol": "SBIN",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "None",
@@ -728,7 +710,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "EXIDEIND",
+      "symbol": "NIFTYBANK",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "None",
@@ -737,7 +719,16 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "HEROMOTOCO",
+      "symbol": "SOLARINDS",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "M&M",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "None",
@@ -755,7 +746,25 @@
       "label": "Cautious Bullish"
     },
     {
+      "symbol": "UPL",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
       "symbol": "LICI",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "AMBER",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "None",
@@ -782,60 +791,6 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "NTPC",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "SBIN",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "UPL",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "SOLARINDS",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "NMDC",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "DIXON",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": 40,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
       "symbol": "INDIANB",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
@@ -845,7 +800,34 @@
       "label": "Cautious Bullish"
     },
     {
+      "symbol": "NTPC",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
       "symbol": "ICICIBANK",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "NIFTY50",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "ASTRAL",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "None",
@@ -881,6 +863,51 @@
       "label": "Cautious Bullish"
     },
     {
+      "symbol": "AUROPHARMA",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "HEROMOTOCO",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "EXIDEIND",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "DIXON",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "NMDC",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": 40,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
       "symbol": "HFCL",
       "monthly_sentiment": "None",
       "weekly_sentiment": "Bullish",
@@ -899,7 +926,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "HINDALCO",
+      "symbol": "MOTHERSON",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "Bullish",
@@ -926,11 +953,47 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "MOTHERSON",
+      "symbol": "HINDALCO",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "Bullish",
       "score_pct": 30,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "FORTIS",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": 25,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "OFSS",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": 25,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "HDFCLIFE",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": 25,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "KPITTECH",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": 25,
       "stars": 4,
       "label": "Cautious Bullish"
     },
@@ -944,16 +1007,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "IEX",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bullish",
-      "score_pct": 25,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "KPITTECH",
+      "symbol": "LODHA",
       "monthly_sentiment": "None",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bullish",
@@ -989,7 +1043,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "HDFCLIFE",
+      "symbol": "IEX",
       "monthly_sentiment": "None",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bullish",
@@ -1007,25 +1061,7 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "FORTIS",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bullish",
-      "score_pct": 25,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "LODHA",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bullish",
-      "score_pct": 25,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "OFSS",
+      "symbol": "SAMMAANCAP",
       "monthly_sentiment": "None",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bullish",
@@ -1043,97 +1079,16 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "MCX",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
+      "symbol": "NIFTYMIDCAP50",
+      "monthly_sentiment": "Bearish",
+      "weekly_sentiment": "Bullish",
+      "daily_sentiment": "Bullish",
+      "score_pct": 20,
       "stars": 4,
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "BANKINDIA",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "PETRONET",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "ALKEM",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "TATASTEEL",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "HINDUNILVR",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "YESBANK",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "RVNL",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "ABB",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "DELHIVERY",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": 15,
-      "stars": 4,
-      "label": "Cautious Bullish"
-    },
-    {
-      "symbol": "BDL",
+      "symbol": "TVSMOTOR",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1151,7 +1106,61 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "TVSMOTOR",
+      "symbol": "HINDUNILVR",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "DELHIVERY",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "MCX",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "BDL",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "GLENMARK",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "BANKINDIA",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "ABB",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1178,13 +1187,58 @@
       "label": "Cautious Bullish"
     },
     {
-      "symbol": "GLENMARK",
+      "symbol": "ALKEM",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
       "score_pct": 15,
       "stars": 4,
       "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "TATASTEEL",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "YESBANK",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "RVNL",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "PETRONET",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": 15,
+      "stars": 4,
+      "label": "Cautious Bullish"
+    },
+    {
+      "symbol": "MUTHOOTFIN",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "Bullish",
+      "daily_sentiment": "Bearish",
+      "score_pct": 10,
+      "stars": 3,
+      "label": "Mixed Trend"
     },
     {
       "symbol": "RBLBANK",
@@ -1205,33 +1259,6 @@
       "label": "Mixed Trend"
     },
     {
-      "symbol": "MUTHOOTFIN",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "Bullish",
-      "daily_sentiment": "Bearish",
-      "score_pct": 10,
-      "stars": 3,
-      "label": "Mixed Trend"
-    },
-    {
-      "symbol": "LICHSGFIN",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "None",
-      "score_pct": 5,
-      "stars": 3,
-      "label": "Mixed Trend"
-    },
-    {
-      "symbol": "BEL",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "None",
-      "score_pct": 5,
-      "stars": 3,
-      "label": "Mixed Trend"
-    },
-    {
       "symbol": "HDFCBANK",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "Bearish",
@@ -1241,7 +1268,7 @@
       "label": "Mixed Trend"
     },
     {
-      "symbol": "INDIGO",
+      "symbol": "COFORGE",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "None",
@@ -1268,7 +1295,7 @@
       "label": "Mixed Trend"
     },
     {
-      "symbol": "COFORGE",
+      "symbol": "INDIGO",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "None",
@@ -1286,20 +1313,29 @@
       "label": "Mixed Trend"
     },
     {
+      "symbol": "BEL",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "Bearish",
+      "daily_sentiment": "None",
+      "score_pct": 5,
+      "stars": 3,
+      "label": "Mixed Trend"
+    },
+    {
+      "symbol": "LICHSGFIN",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "Bearish",
+      "daily_sentiment": "None",
+      "score_pct": 5,
+      "stars": 3,
+      "label": "Mixed Trend"
+    },
+    {
       "symbol": "JUBLFOOD",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "Bullish",
       "daily_sentiment": "None",
       "score_pct": -5,
-      "stars": 3,
-      "label": "Mixed Trend"
-    },
-    {
-      "symbol": "INDHOTEL",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "Bullish",
-      "score_pct": -10,
       "stars": 3,
       "label": "Mixed Trend"
     },
@@ -1331,25 +1367,25 @@
       "label": "Mixed Trend"
     },
     {
-      "symbol": "ICICIGI",
-      "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "None",
+      "symbol": "INDHOTEL",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "Bearish",
       "daily_sentiment": "Bullish",
-      "score_pct": -15,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "SHREECEM",
-      "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bullish",
-      "score_pct": -15,
-      "stars": 2,
-      "label": "Cautious Bearish"
+      "score_pct": -10,
+      "stars": 3,
+      "label": "Mixed Trend"
     },
     {
       "symbol": "PATANJALI",
+      "monthly_sentiment": "Bearish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": -15,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "ICICIGI",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bullish",
@@ -1376,6 +1412,24 @@
       "label": "Cautious Bearish"
     },
     {
+      "symbol": "SHREECEM",
+      "monthly_sentiment": "Bearish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bullish",
+      "score_pct": -15,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "CGPOWER",
+      "monthly_sentiment": "Bullish",
+      "weekly_sentiment": "Bearish",
+      "daily_sentiment": "Bearish",
+      "score_pct": -20,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
       "symbol": "GAIL",
       "monthly_sentiment": "Bullish",
       "weekly_sentiment": "Bearish",
@@ -1394,79 +1448,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "CGPOWER",
-      "monthly_sentiment": "Bullish",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "Bearish",
-      "score_pct": -20,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "ETERNAL",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": -25,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "PAYTM",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": -25,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "HAL",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": -25,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "MANKIND",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": -25,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "DLF",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": -25,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "CUMMINSIND",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": -25,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "ASIANPAINT",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "Bearish",
-      "score_pct": -25,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "OBEROIRLTY",
+      "symbol": "WIPRO",
       "monthly_sentiment": "None",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1484,7 +1466,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "360ONE",
+      "symbol": "ASIANPAINT",
       "monthly_sentiment": "None",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1493,7 +1475,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "HCLTECH",
+      "symbol": "DLF",
       "monthly_sentiment": "None",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1511,7 +1493,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "HINDPETRO",
+      "symbol": "PAYTM",
       "monthly_sentiment": "None",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1520,7 +1502,43 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "WIPRO",
+      "symbol": "CUMMINSIND",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": -25,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "360ONE",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": -25,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "ETERNAL",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": -25,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "MANKIND",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": -25,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "HCLTECH",
       "monthly_sentiment": "None",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1547,7 +1565,34 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "CONCOR",
+      "symbol": "HINDPETRO",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": -25,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "OBEROIRLTY",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": -25,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "HAL",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "Bearish",
+      "score_pct": -25,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "SBICARD",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "Bullish",
       "daily_sentiment": "Bearish",
@@ -1556,7 +1601,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "SBICARD",
+      "symbol": "CONCOR",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "Bullish",
       "daily_sentiment": "Bearish",
@@ -1574,7 +1619,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "DMART",
+      "symbol": "DABUR",
       "monthly_sentiment": "None",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "None",
@@ -1583,7 +1628,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "DRREDDY",
+      "symbol": "DMART",
       "monthly_sentiment": "None",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "None",
@@ -1611,6 +1656,33 @@
     },
     {
       "symbol": "HINDZINC",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "Bearish",
+      "daily_sentiment": "None",
+      "score_pct": -35,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "NBCC",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "Bearish",
+      "daily_sentiment": "None",
+      "score_pct": -35,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "DRREDDY",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "Bearish",
+      "daily_sentiment": "None",
+      "score_pct": -35,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "BANDHANBNK",
       "monthly_sentiment": "None",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "None",
@@ -1682,51 +1754,6 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "NBCC",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "None",
-      "score_pct": -35,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "DABUR",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "None",
-      "score_pct": -35,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "BANDHANBNK",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "None",
-      "score_pct": -35,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "APOLLOHOSP",
-      "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": -40,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "SBILIFE",
-      "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": -40,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
       "symbol": "AMBUJACEM",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
@@ -1745,16 +1772,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "BLUESTARCO",
-      "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": -40,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "FEDERALBNK",
+      "symbol": "APOLLOHOSP",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "None",
@@ -1772,25 +1790,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "ADANIGREEN",
-      "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": -40,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "BAJAJ-AUTO",
-      "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": -40,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "JIOFIN",
+      "symbol": "FEDERALBNK",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "None",
@@ -1808,6 +1808,15 @@
       "label": "Cautious Bearish"
     },
     {
+      "symbol": "JIOFIN",
+      "monthly_sentiment": "Bearish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": -40,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
       "symbol": "NCC",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
@@ -1817,16 +1826,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "KOTAKBANK",
-      "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "None",
-      "daily_sentiment": "None",
-      "score_pct": -40,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "MPHASIS",
+      "symbol": "BLUESTARCO",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "None",
@@ -1844,11 +1844,47 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "UNITDSPR",
+      "symbol": "BAJAJ-AUTO",
       "monthly_sentiment": "Bearish",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "Bullish",
-      "score_pct": -50,
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": -40,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "ADANIGREEN",
+      "monthly_sentiment": "Bearish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": -40,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "MPHASIS",
+      "monthly_sentiment": "Bearish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": -40,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "KOTAKBANK",
+      "monthly_sentiment": "Bearish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": -40,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "SBILIFE",
+      "monthly_sentiment": "Bearish",
+      "weekly_sentiment": "None",
+      "daily_sentiment": "None",
+      "score_pct": -40,
       "stars": 2,
       "label": "Cautious Bearish"
     },
@@ -1862,25 +1898,16 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "PGEL",
-      "monthly_sentiment": "None",
+      "symbol": "UNITDSPR",
+      "monthly_sentiment": "Bearish",
       "weekly_sentiment": "Bearish",
-      "daily_sentiment": "Bearish",
-      "score_pct": -60,
+      "daily_sentiment": "Bullish",
+      "score_pct": -50,
       "stars": 2,
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "JINDALSTEL",
-      "monthly_sentiment": "None",
-      "weekly_sentiment": "Bearish",
-      "daily_sentiment": "Bearish",
-      "score_pct": -60,
-      "stars": 2,
-      "label": "Cautious Bearish"
-    },
-    {
-      "symbol": "MARICO",
+      "symbol": "JSWSTEEL",
       "monthly_sentiment": "None",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "Bearish",
@@ -1898,7 +1925,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "JSWSTEEL",
+      "symbol": "JINDALSTEL",
       "monthly_sentiment": "None",
       "weekly_sentiment": "Bearish",
       "daily_sentiment": "Bearish",
@@ -1916,7 +1943,25 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "ADANIENSOL",
+      "symbol": "PGEL",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "Bearish",
+      "daily_sentiment": "Bearish",
+      "score_pct": -60,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "MARICO",
+      "monthly_sentiment": "None",
+      "weekly_sentiment": "Bearish",
+      "daily_sentiment": "Bearish",
+      "score_pct": -60,
+      "stars": 2,
+      "label": "Cautious Bearish"
+    },
+    {
+      "symbol": "TATACHEM",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1934,7 +1979,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "UNIONBANK",
+      "symbol": "ULTRACEMCO",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1943,7 +1988,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "PNB",
+      "symbol": "UNIONBANK",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1961,7 +2006,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "ULTRACEMCO",
+      "symbol": "PNB",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -1970,7 +2015,7 @@
       "label": "Cautious Bearish"
     },
     {
-      "symbol": "TATACHEM",
+      "symbol": "ADANIENSOL",
       "monthly_sentiment": "Bearish",
       "weekly_sentiment": "None",
       "daily_sentiment": "Bearish",
@@ -2969,6 +3014,24 @@
         "prev_month": "2026-10"
       },
       {
+        "symbol": "NIFTYBANK",
+        "gap_dir": "Gap-Up",
+        "close_band": "Strong",
+        "label": "Bullish Impulse Convergence",
+        "sentiment": "Bullish",
+        "t_open": 54837.19921875,
+        "t_close": 64787.1484375,
+        "t_spread": 10611.3984375,
+        "t_cp": 0.9617,
+        "t1_cp": 0.4349,
+        "delta_cp": 0.5268,
+        "vol_delta_pct": 15.6,
+        "t_vol": 7682700,
+        "t1_vol": 6644000,
+        "latest_month": "2026-11",
+        "prev_month": "2026-10"
+      },
+      {
         "symbol": "AUBANK",
         "gap_dir": "Gap-Up",
         "close_band": "Strong",
@@ -3235,6 +3298,24 @@
         "vol_delta_pct": 5.4,
         "t_vol": 22419865,
         "t1_vol": 21276411,
+        "latest_month": "2026-11",
+        "prev_month": "2026-10"
+      },
+      {
+        "symbol": "NIFTY50",
+        "gap_dir": "Gap-Up",
+        "close_band": "Strong",
+        "label": "Bullish Impulse Convergence",
+        "sentiment": "Bullish",
+        "t_open": 23222.30078125,
+        "t_close": 26150.55078125,
+        "t_spread": 2943.5,
+        "t_cp": 1.0,
+        "t1_cp": 0.8773,
+        "delta_cp": 0.1227,
+        "vol_delta_pct": 10.8,
+        "t_vol": 7703200,
+        "t1_vol": 6950100,
         "latest_month": "2026-11",
         "prev_month": "2026-10"
       },
@@ -3738,6 +3819,21 @@
         "t1_spread": 33.64999999999998
       },
       {
+        "symbol": "SAMMAANCAP",
+        "sentiment": "Bullish",
+        "label": "Bullish Volume Trap",
+        "vol_delta_pct": 25.8,
+        "spread_delta_pct": -7.0,
+        "body_ratio": 0.1693,
+        "t_cp": 0.6888,
+        "t_open": 130.0,
+        "t_close": 130.74,
+        "t_vol": 8975994,
+        "t1_vol": 7133730,
+        "t_spread": 4.36999999999999,
+        "t1_spread": 4.699999999999989
+      },
+      {
         "symbol": "SBICARD",
         "sentiment": "Bearish",
         "label": "Bearish Volume Trap",
@@ -3969,6 +4065,23 @@
         "t1_vol": 3010263,
         "t_spread": 62.700000000000045,
         "t1_spread": 66.70000000000005,
+        "latest_week": "2026-W50",
+        "prev_week": "2026-W49"
+      },
+      {
+        "symbol": "NIFTYMIDCAP50",
+        "sentiment": "Bullish",
+        "label": "Bullish Volume Trap",
+        "vol_delta_pct": 1.0,
+        "spread_delta_pct": -27.5,
+        "body_ratio": 0.2471,
+        "t_cp": 0.5582,
+        "t_open": 17950.349609375,
+        "t_close": 18043.349609375,
+        "t_vol": 2011900,
+        "t1_vol": 1991700,
+        "t_spread": 376.400390625,
+        "t1_spread": 519.44921875,
         "latest_week": "2026-W50",
         "prev_week": "2026-W49"
       },
@@ -4620,6 +4733,21 @@
         "t1_spread": 0.3099999999999987
       },
       {
+        "symbol": "SAMMAANCAP",
+        "scenario": "Vol_Surge_Spread_Contraction",
+        "label": "Absorption Signal",
+        "sentiment": "Bullish",
+        "vol_delta_pct": 25.8,
+        "spread_delta_pct": -7.0,
+        "t_cp": 0.6888,
+        "t_open": 130.0,
+        "t_close": 130.74,
+        "t_vol": 8975994,
+        "t1_vol": 7133730,
+        "t_spread": 4.36999999999999,
+        "t1_spread": 4.699999999999989
+      },
+      {
         "symbol": "ITC",
         "scenario": "Vol_Drop_Spread_Expansion",
         "label": "Effort Without Result",
@@ -5083,6 +5211,21 @@
         "t1_vol": 69234041,
         "t_spread": 3.200000000000017,
         "t1_spread": 2.829999999999984
+      },
+      {
+        "symbol": "NIFTYMIDCAP50",
+        "scenario": "Vol_Surge_Spread_Contraction",
+        "label": "Absorption Signal",
+        "sentiment": "Bullish",
+        "vol_delta_pct": 27.0,
+        "spread_delta_pct": -25.0,
+        "t_cp": 0.4434,
+        "t_open": 18089.69921875,
+        "t_close": 18013.05078125,
+        "t_vol": 690800,
+        "t1_vol": 544000,
+        "t_spread": 177.150390625,
+        "t1_spread": 236.05078125
       },
       {
         "symbol": "HINDALCO",
@@ -6101,6 +6244,23 @@
         "prev_week": "2026-W49"
       },
       {
+        "symbol": "NIFTYMIDCAP50",
+        "scenario": "Vol_Surge_Spread_Contraction",
+        "label": "Absorption Signal",
+        "sentiment": "Bullish",
+        "vol_delta_pct": 1.0,
+        "spread_delta_pct": -27.5,
+        "t_cp": 0.5582,
+        "t_open": 17950.349609375,
+        "t_close": 18043.349609375,
+        "t_vol": 2011900,
+        "t1_vol": 1991700,
+        "t_spread": 376.400390625,
+        "t1_spread": 519.44921875,
+        "latest_week": "2026-W50",
+        "prev_week": "2026-W49"
+      },
+      {
         "symbol": "HINDALCO",
         "scenario": "Vol_Drop_Spread_Expansion",
         "label": "Effort Without Result",
@@ -7000,6 +7160,23 @@
         "t1_vol": 17979120,
         "t_spread": 46.19999999999999,
         "t1_spread": 50.25,
+        "latest_month": "2026-11",
+        "prev_month": "2026-10"
+      },
+      {
+        "symbol": "NIFTYMIDCAP50",
+        "scenario": "Vol_Drop_Spread_Expansion",
+        "label": "Effort Without Result",
+        "sentiment": "Bearish",
+        "vol_delta_pct": -3.2,
+        "spread_delta_pct": 34.8,
+        "t_cp": 1.0,
+        "t_open": 16568.94921875,
+        "t_close": 18249.94921875,
+        "t_vol": 8462200,
+        "t1_vol": 8742200,
+        "t_spread": 1682.599609375,
+        "t1_spread": 1248.548828125,
         "latest_month": "2026-11",
         "prev_month": "2026-10"
       },
@@ -8844,6 +9021,26 @@
         "max_gain_pct": 0.29,
         "max_drawdown_pct": -4.46,
         "above_signal_close": false,
+        "track_sessions": 10
+      },
+      {
+        "symbol": "SAMMAANCAP",
+        "label": "Gap-Up Rejection",
+        "sentiment": "Bearish",
+        "status": "Tracking",
+        "signal_date": "2026-12-04",
+        "trigger_date": "2026-12-07",
+        "sessions_since_trigger": 5,
+        "signal_close": 122.52,
+        "trigger_open": 123.0,
+        "trigger_close": 119.65,
+        "gap_pct": 0.39,
+        "trigger_change_pct": -2.72,
+        "last_close": 130.74,
+        "return_pct": 9.27,
+        "max_gain_pct": 12.6,
+        "max_drawdown_pct": -0.71,
+        "above_signal_close": true,
         "track_sessions": 10
       },
       {
