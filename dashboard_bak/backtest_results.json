@@ -1,12 +1,28 @@
 {
-  "generated_at": "2026-12-15T02:34:00.441301+00:00",
+  "generated_at": "2026-12-15T09:07:19.810973+00:00",
   "overall_metrics": {
-    "total_sequences": 9337,
-    "win_rate": 76.17647058823529,
-    "total_completed": 259,
+    "total_sequences": 9560,
+    "win_rate": 76.24633431085044,
+    "total_completed": 260,
     "total_failed": 81
   },
   "completions_daily": [
+    {
+      "symbol": "SAMMAANCAP",
+      "start_date": "2026-11-27",
+      "completion_date": "2026-12-04",
+      "trigger_pattern": "Bearish Impulse Convergence",
+      "t_vol": 5416019.0,
+      "vol_surge_pct": 84.46880934929332,
+      "fwd_return_5b": -2.7832190662748912,
+      "win": true,
+      "sentiment": "Bearish",
+      "gauntlet_passed": true,
+      "vol_score": 0.014269063926386938,
+      "close_score": 0.7788944723618069,
+      "drift_score": 0.5081938354191313,
+      "confidence": 41.9
+    },
     {
       "symbol": "BRITANNIA",
       "start_date": "2026-11-27",
