@@ -1,12 +1,28 @@
 {
-  "generated_at": "2026-12-16T05:21:27.978087+00:00",
+  "generated_at": "2026-12-16T20:40:07.854190+00:00",
   "overall_metrics": {
-    "total_sequences": 9395,
-    "win_rate": 76.31578947368422,
-    "total_completed": 261,
+    "total_sequences": 9603,
+    "win_rate": 76.38483965014578,
+    "total_completed": 262,
     "total_failed": 81
   },
   "completions_daily": [
+    {
+      "symbol": "ANGELONE",
+      "start_date": "2026-12-02",
+      "completion_date": "2026-12-09",
+      "trigger_pattern": "Bullish Impulse Convergence",
+      "t_vol": 10433001.0,
+      "vol_surge_pct": 88.51728719439575,
+      "fwd_return_5b": 4.370179948586118,
+      "win": true,
+      "sentiment": "Bullish",
+      "gauntlet_passed": true,
+      "vol_score": 0.0,
+      "close_score": 0.9615384615384616,
+      "drift_score": 0.9875801282051253,
+      "confidence": 58.2
+    },
     {
       "symbol": "GODREJPROP",
       "start_date": "2026-12-01",
@@ -4130,7 +4146,7 @@
       "trigger_pattern": "Bearish Impulse Convergence",
       "t_vol": 11478081.0,
       "vol_surge_pct": 53.121499411490916,
-      "fwd_return_5b": -18.10245429089112,
+      "fwd_return_5b": -18.65151265579531,
       "win": true,
       "sentiment": "Bearish",
       "gauntlet_passed": true,
