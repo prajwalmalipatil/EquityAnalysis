@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-21T20:36:40.402808+00:00",
+  "generated_at": "2026-12-22T18:25:31.987282+00:00",
   "generator": "Macro Intelligence Pipeline",
   "pipeline_version": "2.1.0",
   "repository_version": "v1",
@@ -39,14 +39,14 @@
     }
   },
   "engine_version": "1.0",
-  "research_events": 38201,
-  "active_sequences": 206,
-  "completed_sequences": 555,
-  "failed_sequences": 13119,
-  "last_market_date": "2026-12-21",
+  "research_events": 38278,
+  "active_sequences": 190,
+  "completed_sequences": 557,
+  "failed_sequences": 13155,
+  "last_market_date": "2026-12-22",
   "files": {
-    "summary": "summary.cf8ac0.json",
+    "summary": "summary.1ecdfa.json",
     "indicator_catalog": "indicator_catalog.89447c.json",
-    "history_index": "history_index.86f93c.json"
+    "history_index": "history_index.0b1d27.json"
   }
 }
